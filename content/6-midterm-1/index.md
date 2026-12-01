@@ -5,7 +5,7 @@ tags: [exam, midterm-1]
 aliases: ["Midterm 1", "MT1", "Exam 1", "exam 1 guide"]
 ---
 
-*Fall 2026 Midterm 1 was **Tue Oct 6, 9:30–10:50 am** (80 min, in class) in **ECEB 3081** · scope **HW 1–3 and Lectures 2–9** · 100 pts, about 0.8 min per point · built from the four past Midterm 1s with solutions, the lecture notebooks (with the [[lectures|Lecture 12 review]]) and HW 1–3*
+*Fall 2026 Midterm 1 was **Tue Oct 6, 9:30–10:50 am** (80 min, in class) in **ECEB 3081** · scope **HW 1–3 and Lectures 2–9** · 100 pts, about 0.8 min per point · built from the four past Midterm 1s with solutions, the lecture notebooks (with the [[lectures|Lecture 12 review]]) and HW 1–3 · see also [[9-midterm-2/index|Midterm 2]]*
 
 > [!abstract] In one breath
 > Four past exams, two templates. The **Fall** exams (written by Prof. Snyder, who also writes the homework) go *tensor code → gradient descent by hand → computational graph → linear regression → (logistic regression)*, with a T/F block in Fall 2025. The **Spring** exams (another section) share the first three and add SVMs and `nn.Module`/`DataLoader` code. Every exam had a computational graph and a two-step gradient-descent problem: **30–40 points** from those two alone. The review lecture promised "less focus on code syntax, more on the concepts of what code is trying to accomplish or the mathematical concepts", in a mix of free response, fill-in-the-code, multiple choice and T/F.

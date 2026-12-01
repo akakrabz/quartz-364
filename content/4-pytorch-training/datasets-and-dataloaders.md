@@ -1,7 +1,7 @@
 ---
 title: "Datasets and DataLoaders"
 description: "torch.utils.data: writing a Dataset (__init__, __len__, __getitem__), wrapping tensors with TensorDataset, splitting with SubsetRandomSampler, Subset or random_split, and serving shuffled mini-batches with DataLoader (batch_size, shuffle, sampler, drop_last) — with the batch shapes, the batch count, torchvision's Fashion-MNIST and the Spring 2026 exam dataset."
-tags: [topic, training]
+tags: [topic, training, midterm-2]
 aliases: ["Dataset", "DataLoader", "torch.utils.data", "__getitem__", "__len__", "SubsetRandomSampler", "random_split", "TensorDataset", "batch size", "torchvision datasets", "FashionMNIST", "transforms.ToTensor"]
 ---
 
@@ -191,7 +191,7 @@ The Lecture 11 version builds its tensors from `dataset.data` instead — the ra
 >
 > Write `dtype=torch.float32` in both `torch.tensor` calls so it works with the float model and MSE in part (iii). [[6-midterm-1/spring-2025|Spring 2025]] Q7 needs a `train_loader` with batch size 8, e.g. `DataLoader(dataset, batch_size=8, shuffle=True)` (the official key writes `split_dataset(dataset)`, a helper the problem never defines). The Spring formula sheets list `batch_size`, `shuffle` and `sampler` with the Lecture 11 descriptions.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/fall-2024#problem-2--datasets-dataloaders-and-sgd-20-pts|Fall 2024 Q2(a)–(b)]]: name the three `Dataset` methods, and build training and validation loaders that each give four batches from 36 points (batch size 9, one `SubsetRandomSampler` each). [[9-midterm-2/fall-2025#problem-1--true-or-false-30-pts|Fall 2025 1(a)–(b)]]: true/false on the same facts. Drill: [[9-midterm-2/review-pytorch-modules#dataset-dataloader-optimizer|Dataset, DataLoader, optimizer]].
 
 ## PyTorch docs

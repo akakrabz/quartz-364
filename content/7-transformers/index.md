@@ -1,11 +1,11 @@
 ---
 title: "Transformers"
 description: "Unit 7 (Lectures 18–21): how text becomes model input (embeddings, tokens), sequence-to-sequence RNNs for translation, attention, the Transformer built up from a Skinny to a Full model, PyTorch's ready-made Transformer layers, encoder-only models for text classification with a <CLS> token, and the Vision Transformer, plus a guide to the Attention Is All You Need paper."
-tags: [unit, transformers]
+tags: [unit, transformers, midterm-2]
 aliases: ["unit 7"]
 ---
 
-*Lectures 18–21 · after [[5-deep-networks/index|Deep networks]] · all of it is in the [[9-midterm-2/index|Midterm 2]] scope*
+*Lectures 18–21 · [[9-midterm-2/index|Midterm 2]] scope · after [[5-deep-networks/index|Deep networks]]*
 
 The transformer lectures start where the RNN lectures stopped: with the question of how a model should **read** its input. Lecture 18 ("Transformers I: Words, Tokenization, and Vocabulary") replaces hand-made one-hot letters with **learned embeddings**, then moves from letters to **tokens** and a **vocabulary**, and applies the same `EmbeddingRNN` to sentiment analysis of Amazon review titles. Lecture 19 ("Transformers II") sets up English→French translation with sequence-to-sequence RNNs, shows their three limitations, and introduces **attention** and a stripped-down "Skinny" Transformer. Lecture 20 ("Transformers III") adds the remaining pieces — feed-forward networks, residual Add & Norm, positional encoding and multi-head attention — to reach the full model of the paper. Lecture 21 ("Transformers IV: Beyond Sequence Transduction") rebuilds that model in a few lines with PyTorch's own layer classes, then drops the decoder to **classify** text from a `<CLS>` token, and finally feeds the same encoder **image patches** instead of words: the Vision Transformer.
 

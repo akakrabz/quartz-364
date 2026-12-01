@@ -1,7 +1,7 @@
 ---
 title: "Tokenization and vocabulary"
 description: "Splitting text into tokens and numbering them: character, n-gram and word tokens, the trade-off between information per token and vocabulary size, the token → index → embedding pipeline, and the Lecture 18 sentiment-analysis set-up (Amazon review titles, word tokens, a min_freq vocabulary cut-off, a bidirectional EmbeddingRNN), with vocabulary sizes computed from the course data and the notebook's preprocessing quirks."
-tags: [topic, transformers]
+tags: [topic, transformers, midterm-2]
 aliases: ["tokens", "token", "vocabulary", "vocab", "tokenizer", "sentiment analysis", "min_freq", "Amazon Review Polarity"]
 ---
 
@@ -28,7 +28,7 @@ The surname task already used tokens: each letter was one, from a vocabulary of 
 - What `min_freq` does: it drops rare words from the vocabulary, and here also drops every title that contains one. Raising it shrinks $V$ and the embedding, but also the set of usable examples, and it biases the data toward short titles.
 - Out-of-vocabulary tokens have no row in the embedding; something must handle them (drop the example, as here, or map them to a reserved "unknown" index).
 - How to read the bidirectional head `(fc(outputs[-1]) + fc(outputs[0]))/2`.
-- Tokens are not only for text: an image can be cut into non-overlapping patches, which is where the transformer lectures are headed.
+- Tokens are not only for text: an image can be cut into non-overlapping patches, which is where the Transformer lectures end up ([[7-transformers/vision-transformer|Lecture 21]]).
 
 ## From the lecture
 
@@ -172,7 +172,7 @@ Two things to read off. The vocabulary shrinks by orders of magnitude, and with 
 
 ## Beyond words
 
-Tokenization is not specific to text. In the upcoming transformer lectures an image is split into non-overlapping **patches**, each patch is a token, and the same trade-off appears: big patches give short sequences of informative tokens, small patches give long sequences. Real language models also use **subword** tokenizers that learn a vocabulary of frequent character groups, the n-gram column of the figure; the lecture does not cover how those are built.
+Tokenization is not specific to text. In the later Transformer lectures ([[7-transformers/vision-transformer|the Vision Transformer]] of Lecture 21) an image is split into non-overlapping **patches**, each patch is a token, and the same trade-off appears: big patches give short sequences of informative tokens, small patches give long sequences. Real language models also use **subword** tokenizers that learn a vocabulary of frequent character groups, the n-gram column of the figure; the lecture does not cover how those are built.
 
 > [!trap] Common mistakes and notebook quirks
 > - **Tokenizing two ways.** Counting (`load_reviews`) splits with `r' \1'`, filtering (`filter_reviews`) with `r' \1 '`. Words glued to punctuation come out differently: in "print carriage jam...arrghh!!" counting sees `.arrghh` but filtering looks up `arrghh`, and "101,000" is counted as `101` + `,000` but filtered as `000`. That is why even `min_freq = 1` rejects titles — 8 of the first 10,008 in the run above, every one of them for this reason. Use one tokenizer function everywhere.
@@ -194,7 +194,7 @@ Tokenization is not specific to text. In the upcoming transformer lectures an im
 > > 2. `["dont", "buy", "this", "!", "!"]`: each `!` is padded and split off, the apostrophe is deleted, and the empty strings from the double spaces are dropped.
 > > 3. A title survives only if every one of its words is frequent; each extra word is another chance to contain a rare one, so long titles are filtered out more often.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/spring-2026#problem-1--fact-or-cap-30-pts|Spring 2026 1(l)]]: tokens can be letters, words or something in between (True). Vision Transformer tokens are counted in [[9-midterm-2/fall-2025#problem-5--mlp-cnn-or-vision-transformer-23-pts|Fall 2025 Q5(b)]]. Drill: [[9-midterm-2/true-false|T/F bank]].
 
 ## PyTorch docs

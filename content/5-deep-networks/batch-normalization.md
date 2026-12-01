@@ -1,7 +1,7 @@
 ---
 title: "Batch normalization"
 description: "What nn.BatchNorm2d computes (per-channel mean and variance over the batch and all pixels, then a learned scale γ and shift β), training vs evaluation mode and the running statistics, a worked numerical example, parameter counts, and Lecture 16's experiment showing faster, learning-rate-robust training."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["batch norm", "BatchNorm", "BN", "BatchNorm2d", "BatchNorm1d", "running mean", "running variance", "batch statistics"]
 ---
 
@@ -147,7 +147,7 @@ def bn_cnn(use_bn):
 > - `nn.BatchNorm1d` in training mode on a batch of a single sample ($1\times C$) raises "Expected more than 1 value per channel when training"; there is nothing to average.
 > - Keeping `bias=True` on a convolution right before BN: harmless but wasted parameters.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > True/false only: batch norm does not normalize the colour channels of the input image ([[9-midterm-2/fall-2024#problem-1--true-or-false-30-pts|Fall 2024 1(g)]]); it is not switched off by `model.eval()` ([[9-midterm-2/spring-2026#problem-1--fact-or-cap-30-pts|Spring 2026 1(f)]]); it was introduced against "internal covariate shift" ([[9-midterm-2/spring-2026#problem-1--fact-or-cap-30-pts|Spring 2026 1(j)]]). Drill: [[9-midterm-2/true-false|T/F bank]].
 
 ## PyTorch docs

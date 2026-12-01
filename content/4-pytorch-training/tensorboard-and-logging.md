@@ -5,7 +5,7 @@ tags: [topic, training]
 aliases: ["TensorBoard", "SummaryWriter", "add_scalar", "logging", "experiment tracking", "ablation study", "tfevents"]
 ---
 
-*Lecture 22 · [[4-pytorch-training/index|PyTorch training]] · builds on [[4-pytorch-training/training-loop|the training loop]] · used with [[4-pytorch-training/learning-rate-schedulers|learning-rate schedulers]] and [[4-pytorch-training/underfitting-and-overfitting|diagnosing the fit]] · not on Midterm 2*
+*Lecture 22 · [[4-pytorch-training/index|PyTorch training]] · builds on [[4-pytorch-training/training-loop|the training loop]] · used with [[4-pytorch-training/learning-rate-schedulers|learning-rate schedulers]] and [[4-pytorch-training/underfitting-and-overfitting|diagnosing the fit]] · outside the Midterm 2 scope*
 
 > [!abstract] In one breath
 > To compare training runs you need their curves side by side, while they train and afterwards. **TensorBoard** does this with two lines of code: create a [`SummaryWriter`](https://docs.pytorch.org/docs/stable/tensorboard.html) pointing at a folder for this run, and call `writer.add_scalar(tag, value, step)` wherever you would have printed a number. Each run writes an event file into its own sub-folder; `tensorboard --logdir=logs` serves an interactive page that overlays every run in `logs/`. The lecture uses it to compare six Transformer runs and reads off a design decision.
@@ -51,7 +51,7 @@ The moving parts:
 - For the final project: also save model checkpoints every few epochs or at the best validation score, because the campus GPUs guarantee about 24 hours and a run can be cut off ([[4-pytorch-training/underfitting-and-overfitting#saving-the-best-model|saving the best model]]).
 
 > [!exam] Said in class
-> Nov 10, 2026: Lecture 22 is not on Midterm 2. This page is for the final project.
+> Nov 10, 2026: Lecture 22 was left out of the Fall 2026 Midterm 2 scope. It was given for the final project.
 
 ## Logging in three steps
 

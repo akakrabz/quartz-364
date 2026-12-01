@@ -1,7 +1,7 @@
 ---
 title: "Text classification with a Transformer encoder"
 description: "Lecture 21's encoder-only Transformer for sentiment analysis: why classification needs no decoder, three ways to turn a variable number of token vectors into one prediction, the <CLS> token borrowed from BERT, the full-review Amazon data set and its 60% majority baseline, the lecture's model and training code, a positional-encoding quirk in the notebook, parameter counts and results."
-tags: [topic, transformers]
+tags: [topic, transformers, midterm-2]
 aliases: ["CLS token", "class token", "encoder-only Transformer", "Transformer text classifier", "sentiment analysis with a Transformer"]
 ---
 
@@ -54,7 +54,7 @@ The only design question is the arrow in the middle: how to get **one** vector o
 > In translation every sentence was wrapped in `<SOS>` and `<EOS>` so the model knew where text starts and ends. `<CLS>` is the same kind of reserved marker with a different job: it is the seat where the answer is collected.
 
 > [!exam] Said in class
-> Nov 10, 2026: this is the model behind the Homework 6 text-classification exercise (Yahoo Answers), and Lecture 21 is inside the Midterm 2 scope ([[9-midterm-2/index|Midterm 2]]).
+> Nov 10, 2026: this is the model behind the Homework 6 text-classification exercise (Yahoo Answers), and Lecture 21 was inside the Fall 2026 Midterm 2 scope ([[9-midterm-2/index#scope|Midterm 2]]).
 
 ## Three ways to get one vector
 

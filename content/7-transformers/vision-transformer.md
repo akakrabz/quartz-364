@@ -1,7 +1,7 @@
 ---
 title: "Vision Transformer"
 description: "How Lecture 21 applies a Transformer encoder to images: cutting an image into non-overlapping P×P patches, flattening each to a 3P²-vector, the shared linear projection that plays the role of an embedding table, the <CLS> token and learned position embeddings, the batched implementation with nn.Unfold, token and parameter counts, the ImageWoof experiment and its results, and how a ViT compares with an MLP and a CNN on input size and first-layer interactions."
-tags: [topic, transformers]
+tags: [topic, transformers, midterm-2]
 aliases: ["ViT", "image patches as tokens", "patch embedding", "ImageWoof", "nn.Unfold"]
 ---
 
@@ -58,7 +58,7 @@ Reading the figure from the bottom: the image is tiled into patches; the patches
 > A sentence is a row of word tokens; an image becomes a row of patch tokens. The linear projection is the patch's "embedding lookup", the position embedding says where in the picture the patch sat, and from there the model cannot tell it is not reading text.
 
 > [!exam] Said in class
-> Nov 10, 2026: Vision Transformers appeared "a little bit" in Homework 6 (tokenizing a small image by hand), and Lecture 21 is in the Midterm 2 scope. See [[9-midterm-2/index|Midterm 2]].
+> Nov 10, 2026: Vision Transformers appeared "a little bit" in Homework 6 (tokenizing a small image by hand), and Lecture 21 was in the Fall 2026 Midterm 2 scope. See [[9-midterm-2/index#scope|Midterm 2]].
 
 ## Tokenizing an image by hand
 

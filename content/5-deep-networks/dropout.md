@@ -1,7 +1,7 @@
 ---
 title: "Dropout"
 description: "Inverted dropout: zero each activation with probability p during training and scale the survivors by 1/(1-p), do nothing at evaluation; nn.Dropout vs F.dropout (the eval-mode bug), nn.Dropout2d for feature maps, and Lecture 16's experiments showing dropout matters when a big model can memorize noisy labels."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["inverted dropout", "nn.Dropout", "Dropout2d", "F.dropout", "spatial dropout"]
 ---
 
@@ -162,7 +162,7 @@ Same 2,000 images and 30% wrong labels, 60 epochs:
 > - Expecting dropout to help on every problem: with clean labels and enough data it changed nothing here; it is a regularizer for overfitting.
 > - Putting `nn.Dropout` (element-wise) on conv feature maps and expecting much effect; `nn.Dropout2d` drops whole channels.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > True/false only: dropout is a technique against overfitting ([[9-midterm-2/fall-2024#problem-1--true-or-false-30-pts|Fall 2024 1(f)]]); in `model.eval()` it does nothing, while batch norm still acts ([[9-midterm-2/spring-2026#problem-1--fact-or-cap-30-pts|Spring 2026 1(f)]]). Drill: [[9-midterm-2/true-false|T/F bank]].
 
 ## PyTorch docs

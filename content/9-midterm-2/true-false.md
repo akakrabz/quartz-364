@@ -5,7 +5,7 @@ tags: [exam, midterm-2]
 aliases: ["Midterm 2 T/F bank", "Midterm 2 true false"]
 ---
 
-*Midterm 2 · true/false was 30 points on every past exam ([[9-midterm-2/fall-2024#problem-1--true-or-false-30-pts|Fall 2024]], [[9-midterm-2/fall-2025#problem-1--true-or-false-30-pts|Fall 2025]], [[9-midterm-2/spring-2025#problem-1--fact-or-cap-30-pts|Spring 2025]], [[9-midterm-2/spring-2026#problem-1--fact-or-cap-30-pts|Spring 2026]]) · ★ = a real past exam item, in scope this semester · the parts the course staff excluded are on [[9-midterm-2/skipped-topics|skipped topics]] · back to [[9-midterm-2/index|Midterm 2]]*
+*Midterm 2 · true/false was 30 points on every past exam ([[9-midterm-2/fall-2024#problem-1--true-or-false-30-pts|Fall 2024]], [[9-midterm-2/fall-2025#problem-1--true-or-false-30-pts|Fall 2025]], [[9-midterm-2/spring-2025#problem-1--fact-or-cap-30-pts|Spring 2025]], [[9-midterm-2/spring-2026#problem-1--fact-or-cap-30-pts|Spring 2026]]) · ★ = a real past exam item in the Fall 2026 scope; the rest restate lecture points in scope · the parts on the course staff's skip list are on [[9-midterm-2/skipped-topics|skipped topics]] · back to [[9-midterm-2/index|Midterm 2]]*
 
 > [!abstract] How to use this page
 > Say True or False out loud, then open the answer. There is no partial credit, so a statement is True only if it is **always** true: watch for "always", "must", "only", "regardless", "equal". Of the 36 real items, 18 are False.

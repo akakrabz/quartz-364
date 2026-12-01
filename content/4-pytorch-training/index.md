@@ -1,13 +1,13 @@
 ---
 title: "PyTorch training"
 description: "Unit 4 (Lectures 10, 11, the GPU part of 14, and 22): the PyTorch machinery every model after Midterm 1 is trained with — nn.Module, loss functions, torch.optim optimizers and schedulers, Datasets and DataLoaders, train/validation/test splits, the training loop, and GPUs — and Lecture 22's training practice: diagnosing underfitting and overfitting, learning-rate schedules, and logging runs with TensorBoard."
-tags: [unit, training]
+tags: [unit, training, midterm-2]
 aliases: ["unit 4", "PyTorch training", "training machinery"]
 ---
 
 Up to Lecture 9, every model was a handful of loose tensors updated by a hand-written gradient-descent loop. Lectures 10 and 11 replace each piece with the PyTorch object built for it — the **model** becomes an `nn.Module`, the **loss** a `torch.nn` loss object, the **learning algorithm** a `torch.optim` optimizer, and the **dataset** a `Dataset` served in mini-batches by a `DataLoader` — and assemble them into the training loop used for every deep network in the rest of the course. Lecture 14 adds the one extra line that makes it run on a GPU. Lecture 22 ("Model Training Best Practices") comes back to the loop at the end of the course, for the final project: how to tell underfitting from overfitting in the curves, why and how to change the learning rate during training, and how to log runs so that they can be compared.
 
-These lectures come after the Midterm 1 scope (Lectures 2–9), but the Spring Midterm 1s each had a 10–15 point code question on exactly this material ([[6-midterm-1/spring-2025|Spring 2025]] Q7, [[6-midterm-1/spring-2026|Spring 2026]] Q8). For **[[9-midterm-2/index|Midterm 2]]**, Lectures 10–11 are in scope (Homework 4: `Dataset`, `DataLoader`, optimizers, `nn.Module`) and Lecture 22 is not ("it won't be on your midterm", said in class on Nov 10, 2026).
+These lectures come after the Midterm 1 scope (Lectures 2–9), but the Spring Midterm 1s each had a 10–15 point code question on exactly this material ([[6-midterm-1/spring-2025|Spring 2025]] Q7, [[6-midterm-1/spring-2026|Spring 2026]] Q8). Lectures 10–11 were in the **[[9-midterm-2/index|Midterm 2]]** scope (Homework 4: `Dataset`, `DataLoader`, optimizers, `nn.Module`); Lecture 22 was not ("it won't be on your midterm", said in class on Nov 10, 2026).
 
 ## Pages, in order
 

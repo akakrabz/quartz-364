@@ -1,7 +1,7 @@
 ---
 title: "PyTorch's Transformer layers"
 description: "Lecture 21's rebuild of the translation Transformer with nn.TransformerEncoderLayer and nn.TransformerDecoderLayer: what one layer object contains, its constructor arguments, what you still write yourself (embeddings, positions, the causal mask, the output layer), stacking with nn.ModuleList, input shapes and batch_first, parameter counts per layer and for the whole model, and how it differs from the hand-built Lecture 20 blocks."
-tags: [topic, transformers]
+tags: [topic, transformers, midterm-2]
 aliases: ["nn.TransformerEncoderLayer", "nn.TransformerDecoderLayer", "multi-layer Transformer", "stacking Transformer layers", "TransformerEncoderLayer"]
 ---
 
@@ -44,7 +44,7 @@ The data flow is unchanged from [[7-transformers/transformer-architecture#traini
 - His summary of the lecture's goal: once you think generally about what a token is, encoder and decoder layers let you build models for many tasks quickly ([[7-transformers/text-classification-with-transformers|text classification]] and [[7-transformers/vision-transformer|images]] follow).
 
 > [!exam] Said in class
-> Nov 10, 2026: Midterm 2 covers Homeworks 4–6, "to the end of transformers", so Lecture 21 is the last lecture in scope. See [[9-midterm-2/index|Midterm 2]].
+> Nov 10, 2026: the Midterm 2 scope was set as Homeworks 4–6, "to the end of transformers", which made Lecture 21 the last lecture in scope. See [[9-midterm-2/index#scope|Midterm 2]].
 
 ## The layer's arguments
 

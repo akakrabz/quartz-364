@@ -1,7 +1,7 @@
 ---
 title: "Data augmentation"
 description: "Random label-preserving transformations of the training images with torchvision transforms.v2: pipelines, where they go in a Dataset, augmenting images and masks together, Lecture 16's four experiments on when augmentation helps and when it hurts, and adversarial examples (FGSM) as augmentation turned against the model."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["augmentation", "image augmentation", "transforms.v2", "torchvision transforms", "tv_tensors", "adversarial examples", "FGSM", "fast gradient sign method", "adversarial training"]
 ---
 
@@ -247,7 +247,7 @@ On the small CNN trained on 6,000 clean images, FGSM against random $\pm\epsilon
 > - `RandomCrop(28, padding=3)` on a 28×28 image does not crop away content permanently: it pads to 34×34 and crops a random 28×28 window, i.e. a random shift of up to 3 pixels.
 > - FGSM uses `sign(grad)`, not the gradient itself, and must `clamp` to the valid pixel range.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/fall-2025#problem-2--layer-shapes-and-augmentations-17-pts|Fall 2025 Q2(b)]] (12 points): for fruit photos and for images of letters and digits, decide whether flipping, resizing and colour-channel shuffling keep the label. Drill: [[9-midterm-2/review-training-and-activations#dropout-batch-norm-augmentation|dropout, batch norm, augmentation]].
 
 ## PyTorch docs

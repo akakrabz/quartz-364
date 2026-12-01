@@ -1,11 +1,11 @@
 ---
 title: "Deep networks"
 description: "Unit 5 (Lectures 14–17): multilayer perceptrons and activation functions, convolutional networks from the convolution operation to residual and fully convolutional architectures, segmentation, augmentation, batch norm and dropout, the history of CNNs, and recurrent networks (RNN, bidirectional and stacked RNNs, LSTM, GRU)."
-tags: [unit, deep-nets]
+tags: [unit, deep-nets, midterm-2]
 aliases: ["deep nets", "deep learning", "neural networks", "unit 5"]
 ---
 
-*Lectures 14–17 · after Midterm 1 · builds on [[3-linear-models/index|linear models]] and [[4-pytorch-training/index|PyTorch training]]*
+*Lectures 14–17 · after Midterm 1 · [[9-midterm-2/index|Midterm 2]] scope · builds on [[3-linear-models/index|linear models]] and [[4-pytorch-training/index|PyTorch training]]*
 
 Logistic regression draws one straight boundary; this unit stacks layers until the model can represent almost anything, and then adds structure that matches the data. An **MLP** composes linear layers with nonlinear activations. A **CNN** exploits images: small filters, shared across positions, pooled into features that tolerate shifts, and later grown into deep branching and residual networks and into fully convolutional networks that label every pixel. An **RNN** exploits sequences: one cell applied step after step, carrying a hidden state, with gates (LSTM, GRU) to remember over long ranges. Every model is still trained with the same loop, loss and optimizer from [[4-pytorch-training/training-loop|Unit 4]].
 

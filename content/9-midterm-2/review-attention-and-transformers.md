@@ -65,7 +65,7 @@ $$
 
 ## Positional encoding
 
-Self-attention gives the same scores whatever order the tokens come in, so order must be put into the vectors: a position vector is **added** to each token embedding before the first layer ([[9-midterm-2/fall-2025#problem-1--true-or-false-30-pts|F25 1(g)]], True). It can be sinusoidal (fixed; the formula is on the sheet) or a learned embedding indexed by position. An RNN needs none: it reads the tokens one after another, so order is built into the computation. That contrast is Homework 6, Problem 2(c), and it can be seen by running the layers: shuffle the input tokens, and a Transformer encoder layer returns the same output vectors in shuffled order, while an RNN's final state changes (both run in `tools/verify_mt2_torch.py`). → [[7-transformers/positional-encoding|positional encoding]]
+Self-attention gives the same scores whatever order the tokens come in, so order must be put into the vectors: a position vector is **added** to each token embedding before the first layer ([[9-midterm-2/fall-2025#problem-1--true-or-false-30-pts|F25 1(g)]], True). It can be sinusoidal (fixed; the formula was printed on the [[9-midterm-2/fall-2025#the-formula-sheet-that-came-with-the-exam|Fall 2025 sheet]]) or a learned embedding indexed by position. An RNN needs none: it reads the tokens one after another, so order is built into the computation. That contrast is Homework 6, Problem 2(c), and it can be seen by running the layers: shuffle the input tokens, and a Transformer encoder layer returns the same output vectors in shuffled order, while an RNN's final state changes (both run in `tools/verify_mt2_torch.py`). → [[7-transformers/positional-encoding|positional encoding]]
 
 ## Multi-head attention
 
@@ -122,7 +122,7 @@ with `self.attn`, two separate `nn.LayerNorm(d)` and a feed-forward module creat
 > - **Cross-attention with the roles reversed.**
 
 > [!exam] Said in class
-> Self-attention is the ingredient he called the most important, "every Transformer variant has it"; Homework 6 practised interpreting attention; and on Nov 10 he placed "the end of transformers", Lecture 21, inside the Midterm 2 scope. BLEU is never computed by hand. See [[9-midterm-2/index#everything-flagged-in-class|everything flagged in class]].
+> Self-attention is the ingredient the lecturer called the most important, "every Transformer variant has it"; Homework 6 practised interpreting attention; and on Nov 10, 2026 he placed "the end of transformers", Lecture 21, inside the Midterm 2 scope. He said he would never ask for BLEU by hand. See [[9-midterm-2/index#everything-flagged-in-class|everything flagged in class]].
 
 > [!question]- Check yourself
 > 1. $Q = \begin{bmatrix}1&0\\0&2\\1&1\end{bmatrix}$, $K = \begin{bmatrix}2&1\\0&1\\-1&3\end{bmatrix}$. Which token does each token attend to most? With a causal mask and no scaling, what are token 2's weights?

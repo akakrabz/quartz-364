@@ -1,7 +1,7 @@
 ---
 title: "Residual connections"
 description: "Why very deep plain networks train worse than shallow ones, and how ResNet's residual block y = ReLU(F(x) + x) fixes it: identity by default, a direct gradient path through the '+', projection shortcuts when shapes change, parameter counts, and Lecture 16's 21-layer plain-vs-residual experiment."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["residual connection", "residual block", "skip connection", "ResNet", "shortcut connection", "projection shortcut", "identity shortcut", "degradation problem"]
 ---
 

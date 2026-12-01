@@ -1,7 +1,7 @@
 ---
 title: "The Transformer architecture"
 description: "The encoder–decoder Transformer as built in Lectures 19–20: what each block does, how training uses teacher forcing with a causal mask to predict every position in one pass while inference decodes one token at a time, how it removes the three limits of sequence-to-sequence RNNs, the Skinny → Medium → Full progression with its saved BLEU results, parameter counts worked by hand, stacking layers, and the notebook's quirks."
-tags: [topic, transformers]
+tags: [topic, transformers, midterm-2]
 aliases: ["Transformer", "Transformers", "encoder-decoder transformer", "Skinny Transformer", "Medium Transformer", "Full Transformer", "teacher forcing in transformers", "autoregressive decoding"]
 ---
 
@@ -55,13 +55,13 @@ The figure from the paper is the whole model. Left, the **encoder**: input embed
 > A target of $L$ tokens (counting `<EOS>`) gives exactly $L$ next-token predictions in one forward pass, one per prefix. For "The dog is cute !" the six prefixes `<SOS>`, `<SOS> The`, …, `<SOS> The dog is cute !` predict The, dog, is, cute, !, `<EOS>`. The logits are $L\times\lvert V_{dec}\rvert$: $10\times560$ for the 10-token French target in the class run. At inference an untrained model rarely predicts `<EOS>`, so it runs to `MAX_LENGTH` and returns 25 tokens.
 
 > [!tip] Shortcut — reading a BLEU number (0–1 scale)
-> His rule of thumb, from the article the notebook links: 0.2–0.3 the gist is there but easy to misread; 0.3–0.4 understandable, a good translation; 0.4–0.5 high quality, fluent; 0.5–0.6 professional-translator level; above 0.6 "better than human", which he finds hard to make sense of. He will not ask you to compute BLEU by hand ([[7-transformers/sequence-to-sequence-rnns#bleu-scoring-a-translation|BLEU]]).
+> His rule of thumb, from the article the notebook links: 0.2–0.3 the gist is there but easy to misread; 0.3–0.4 understandable, a good translation; 0.4–0.5 high quality, fluent; 0.5–0.6 professional-translator level; above 0.6 "better than human", which he finds hard to make sense of. He said he would never ask for BLEU to be computed by hand ([[7-transformers/sequence-to-sequence-rnns#bleu-scoring-a-translation|BLEU]]).
 
 > [!intuition] Analogy — a summary that fades vs. a source you can reread
 > The S2S decoder gets the encoder's summary once, as its first hidden state, and rewrites it at every word, so the source context gets diluted as the translation goes on. The Transformer decoder rereads the whole encoded sentence through cross-attention at every word, so the context is, if anything, reinforced. The lecture's encoder–decoder GIF shows exactly this.
 
 > [!exam] Said in class
-> Midterm 2 is in class on the Tuesday before Thanksgiving break, after a lecture on model-training best practices and a review session. It covers the Transformer lectures plus a cumulative look at all the deep-network models, with weight on knowing which model is appropriate for a given task. (He first planned a Homework 7 comparing the models as preparation. On Nov 10, 2026 he said there will be no homework before the exam and fixed the scope as Homeworks 4–6, Lectures 10–11 and 14–21: see [[9-midterm-2/index#scope|Midterm 2]].) He described topics after the Transformers as additional material rather than something to be rigorous about.
+> Announced in these lectures: Midterm 2 would be in class on the Tuesday before Thanksgiving break (Nov 17, 2026), after a lecture on model-training best practices and a review session, and would cover the Transformer lectures plus a cumulative look at all the deep-network models, with weight on knowing which model is appropriate for a given task. (He first planned a Homework 7 comparing the models as preparation. On Nov 10, 2026 he said there would be no homework before the exam and fixed the scope as Homeworks 4–6, Lectures 10–11 and 14–21: see [[9-midterm-2/index#scope|Midterm 2]].) He described topics after the Transformers as additional material rather than something to be rigorous about.
 
 ## Training: the whole target in one pass
 
@@ -233,7 +233,7 @@ PyTorch packages exactly this structure as [`nn.Transformer`](https://docs.pytor
 > > 3. It scores **French** words (the decoder's vocabulary, 1,646 entries); 1,443 is the English vocabulary.
 > > 4. `Linear(128, 512)` + `Linear(512, 128)` = $66{,}048 + 65{,}664 = 131{,}712$ (was 65,920).
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/spring-2026#problem-7--attention-is-all-you-need-15-pts|Spring 2026 Q7]] (15 points): write one encoder layer (attention, add, norm, feed-forward, add, norm). [[9-midterm-2/spring-2025#problem-1--fact-or-cap-30-pts|Spring 2025 1(m)]]: decoder-only models have no cross-attention. [[9-midterm-2/spring-2026#problem-1--fact-or-cap-30-pts|Spring 2026 1(n)]]: in cross-attention the queries come from the decoder. Drill: [[9-midterm-2/review-attention-and-transformers|attention and Transformers]].
 
 ## PyTorch docs

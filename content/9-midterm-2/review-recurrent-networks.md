@@ -1,6 +1,6 @@
 ---
 title: "Review: recurrent networks"
-description: "Midterm 2 problem type 3: the RNN recurrence and its shapes, a forward pass by hand with tanh, parameter counts for nn.RNN, GRU, LSTM, bidirectional and stacked layers and for layers given by equations, the missing-state-update bug, what the LSTM and GRU gates do (their equations are on the formula sheet), and the true/false facts past exams asked about recurrent models."
+description: "Midterm 2 problem type 3: the RNN recurrence and its shapes, a forward pass by hand with tanh, parameter counts for nn.RNN, GRU, LSTM, bidirectional and stacked layers and for layers given by equations, the missing-state-update bug, what the LSTM and GRU gates do (their equations were printed on the Fall 2025 formula sheet), and the true/false facts past exams asked about recurrent models."
 tags: [exam, midterm-2, deep-nets]
 aliases: ["RNN review", "recurrent networks review"]
 ---
@@ -75,7 +75,7 @@ for i in range(T):
 
 ## LSTM and GRU
 
-The gate equations are on the [[9-midterm-2/fall-2025#the-formula-sheet-that-came-with-the-exam|formula sheet]]. What to know without it:
+The gate equations were printed on the [[9-midterm-2/fall-2025#the-formula-sheet-that-came-with-the-exam|Fall 2025 formula sheet]] and, by the lecturer's Nov 12 list, on the Fall 2026 one. What to know without them:
 
 - **LSTM**: two states. The **cell state** $c_t = f_t\odot c_{t-1} + i_t\odot g_t$ is the long-term memory: the forget gate $f_t$ decides what to keep, the input gate $i_t$ what to write. The hidden state $h_t = o_t\odot\tanh(c_t)$ is what the layer outputs. Gates are sigmoids (values in $[0, 1]$, soft switches); the candidate $g_t$ is a tanh.
 - **GRU**: one state, two gates. $h_t = (1 - z_t)\odot n_t + z_t\odot h_{t-1}$: the update gate $z_t$ mixes old state and new candidate.
@@ -93,7 +93,7 @@ The gate equations are on the [[9-midterm-2/fall-2025#the-formula-sheet-that-cam
 | Input and output lengths must match in sequence transduction | **No**: an encoder–decoder generates until `<EOS>` | F25 1(i) |
 | RNNs need positional encoding | **No**: they read tokens in order; self-attention does not | Homework 6, 2(c); [[9-midterm-2/review-attention-and-transformers#positional-encoding\|worked]] |
 
-Bidirectional layers need the **whole sequence** before they can run, so they suit classification and encoders, not step-by-step generation. For sequences of images (video), replace the matrix products $W_xx_t$ and $W_hh_{t-1}$ by convolutions, so the state is a feature map (the lecturer's own example in class on Nov 10, from a Homework 6 question).
+Bidirectional layers need the **whole sequence** before they can run, so they suit classification and encoders, not step-by-step generation. For sequences of images (video), replace the matrix products $W_xx_t$ and $W_hh_{t-1}$ by convolutions, so the state is a feature map (the lecturer's own example in class on Nov 10, 2026, from a Homework 6 question).
 
 > [!trap] Common mistakes
 > - **Multiplying a count by $T$.** Weights are shared across time.

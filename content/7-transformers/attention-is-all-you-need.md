@@ -1,7 +1,7 @@
 ---
 title: "Attention Is All You Need (the paper)"
 description: "The 2017 paper by Vaswani et al. that introduced the Transformer, explained section by section: the recurrence bottleneck, the encoder–decoder stacks, scaled dot-product and multi-head attention, the feed-forward sub-layers, shared embeddings, sinusoidal positions, Table 1's case for self-attention, the training recipe (Adam with warmup, dropout, label smoothing), the translation results and ablations, a worked parameter count, and how the ECE 364 implementation differs."
-tags: [topic, transformers, paper]
+tags: [topic, transformers, paper, midterm-2]
 aliases: ["Vaswani et al. 2017", "Transformer paper", "original Transformer paper", "Vaswani 2017"]
 ---
 

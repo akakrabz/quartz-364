@@ -1,7 +1,7 @@
 ---
 title: "Training on a GPU: devices and .to()"
 description: "Why GPUs speed up deep learning, how PyTorch names devices (cpu, cuda:0), choosing a device with torch.cuda.is_available(), moving the model and every batch with .to(device), moving results back with .cpu() for plotting and NumPy, and the device-mismatch errors you will see."
-tags: [topic, training]
+tags: [topic, training, midterm-2]
 aliases: ["GPU", "CUDA", "device", "cuda:0", ".to(device)", "torch.cuda.is_available", ".cpu()", "MPS"]
 ---
 

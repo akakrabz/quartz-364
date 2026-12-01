@@ -1,7 +1,7 @@
 ---
 title: "Experimental setup: train, validation and test sets"
 description: "Why a model is judged on data it never trained on: the roles of the training, validation and test sets, how to split (disjoint, 60:20:20), parameters vs hyperparameters, overfitting and underfitting read off loss curves, and the leaks that make a reported accuracy meaningless."
-tags: [topic, training]
+tags: [topic, training, midterm-2]
 aliases: ["train/validation/test split", "training set", "validation set", "test set", "generalization", "overfitting", "underfitting", "hyperparameters", "early stopping", "data split"]
 ---
 

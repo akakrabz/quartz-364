@@ -53,7 +53,7 @@ Both Spring exams ask for a network $f(x) = w_1^\top\mathrm{ReLU}(w_0x + b_0)$ w
 | training keeps improving, validation **turns worse** | near perfect | peaks, then degrades | **overfitting** | regularize (dropout, weight decay, augmentation), stop earlier, more data |
 | training strong, validation lower but **flat** | strong | plateaus | proper fit | none needed |
 
-[[9-midterm-2/spring-2025#problem-2--it-trained-all-night-and-still-flopped-10-pts|Sp25 2]] is the first row. A gap alone is not overfitting; look at the direction of the validation curve. Lecture 22 is not on the exam, but its page says all of this at length: [[4-pytorch-training/underfitting-and-overfitting|underfitting and overfitting]].
+[[9-midterm-2/spring-2025#problem-2--it-trained-all-night-and-still-flopped-10-pts|Sp25 2]] is the first row. A gap alone is not overfitting; look at the direction of the validation curve. Lecture 22 was outside the Midterm 2 scope, but its page says all of this at length: [[4-pytorch-training/underfitting-and-overfitting|underfitting and overfitting]].
 
 ## Gradient descent, SGD, epochs
 

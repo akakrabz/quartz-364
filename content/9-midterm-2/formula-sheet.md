@@ -1,16 +1,16 @@
 ---
 title: "Midterm 2 formula sheet"
-description: "One page for Midterm 2: what the lecturer said the provided formula sheet will contain and what the Fall 2025 sheet did contain (so you need not memorize it), and next to it everything the sheet does not give and you should know cold: parameter counts, shape rules, attention roles and the mask, layer orders, train-versus-eval behaviour and the model comparison."
+description: "One page for Midterm 2: what the Fall 2025 formula sheet gave and what the lecturer said the Fall 2026 sheet held (so you need not memorize it), and next to it everything such a sheet does not give and you should know cold: parameter counts, shape rules, attention roles and the mask, layer orders, train-versus-eval behaviour and the model comparison."
 tags: [exam, midterm-2]
 aliases: ["Midterm 2 cheat sheet", "MT2 formula sheet"]
 ---
 
-*Midterm 2 · a formula sheet **will be provided** (said in class, Nov 10, 2026) · this semester's sheet has not been posted in the course folder; the Fall 2025 one is reproduced [[9-midterm-2/fall-2025#the-formula-sheet-that-came-with-the-exam|here]] · back to [[9-midterm-2/index|Midterm 2]]*
+*Midterm 2 · the Fall 2025 exam came with a two-page formula sheet, reproduced [[9-midterm-2/fall-2025#the-formula-sheet-that-came-with-the-exam|here]]; the Fall 2026 sheet was shown in class but is not in the course folder · the second half of this page is what a sheet does not give, so know it cold · back to [[9-midterm-2/index|Midterm 2]]*
 
-> [!exam] Said in class
-> There will be a formula sheet as on Midterm 1, and a more extensive one. His example of what it will give: the output size of a convolutional layer, which he called a waste of brain space to memorize. And the hint that goes with it: what is on the sheet tells you what you need not memorize, as opposed to what you should "study and make sense of".
+> [!exam] The Fall 2026 sheet, as described in class
+> The formula sheet of the Fall 2026 exam is not in the course folder. In the review lecture of Nov 12, 2026 the lecturer put it on the screen and named what it held: how to create a fully connected layer and a 2D convolutional layer, how to compute the shape of an output, the receptive-field size, the LSTM and GRU equations, the different kinds of attention, positional encoding, and the diagram of the whole Transformer. He was naming examples from the screen, not reading the whole sheet. Compared with the Fall 2025 sheet below, the one item he named that is new is the receptive-field size. What else he said about the sheet (announced on Nov 10 as more extensive than Midterm 1's, with the convolution output size on it so that nobody memorizes it) is in the [[9-midterm-2/index#format-and-formula-sheet|record of what was announced]] and on [[9-midterm-2/lecture-23-review#what-he-said-about-the-exam|Lecture 23]].
 
-## Expect it on the sheet
+## Given on the sheet
 
 From the Fall 2025 sheet, by the same instructor:
 
@@ -30,7 +30,7 @@ $$
 
 GRU $3\times$, LSTM $4\times$ the RNN count; bidirectional $2\times$; `LayerNorm(d)` and `BatchNorm2d(C)`: $2d$, $2C$; pooling, activations, dropout: 0; multi-head attention $4E^2 + 4E$ for any number of heads. Drop the bias term when `bias=False`. Image size and sequence length are not in a conv, RNN or attention count.
 
-Pooling uses the conv size formula with stride = kernel by default. Global average pooling: $(C, H, W)\to C$. Receptive field: $r_l = r_{l-1} + (k_l - 1)j_{l-1}$, $j_l = j_{l-1}s_l$, $r_0 = j_0 = 1$. Vision Transformer: $(H/P)(W/P)$ tokens (+1 class token) of length $CP^2$.
+Pooling uses the conv size formula with stride = kernel by default. Global average pooling: $(C, H, W)\to C$. Receptive field (on the Fall 2026 sheet, by the lecturer's Nov 12 list; know how to apply it): $r_l = r_{l-1} + (k_l - 1)j_{l-1}$, $j_l = j_{l-1}s_l$, $r_0 = j_0 = 1$. Vision Transformer: $(H/P)(W/P)$ tokens (+1 class token) of length $CP^2$.
 
 ### Recurrent networks
 

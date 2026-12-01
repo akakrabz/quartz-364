@@ -1,5 +1,5 @@
 ---
-title: "Typos and slips in the sources"
+title: "Typos and slips in the Midterm 1 sources"
 description: "Known errors in the official Midterm 1 solutions and lecture notebooks, so they don't trip you up: local partials written as full derivatives (Spring 2025 Q8, Spring 2026 Q9), a wrong entry in the Fall 2025 score table, a mask that admits 0, a sign error in the multi-class objective, the L∞ norm, and several smaller slips — each with the correct version."
 tags: [exam, midterm-1]
 aliases: ["typos in the solutions"]

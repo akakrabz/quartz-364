@@ -5,7 +5,7 @@ tags: [topic, training]
 aliases: ["diagnosing fit", "proper fit", "generalization gap", "underfit vs overfit", "model checkpoint", "reading training curves"]
 ---
 
-*Lecture 22 · [[4-pytorch-training/index|PyTorch training]] · builds on [[4-pytorch-training/experimental-setup|experimental setup]] (splits, overfitting) and [[4-pytorch-training/training-loop|the training loop]] · not on Midterm 2, but the idea is on past exams*
+*Lecture 22 · [[4-pytorch-training/index|PyTorch training]] · builds on [[4-pytorch-training/experimental-setup|experimental setup]] (splits, overfitting) and [[4-pytorch-training/training-loop|the training loop]] · outside the Midterm 2 scope, but the idea is on past exams*
 
 > [!abstract] In one breath
 > Plot two things every epoch: how the model does on the data it trains on, and how it does on held-out validation data. **Underfitting**: both are poor and close together, and the loss flattens early or crawls. **Overfitting**: training is near perfect while validation peaks and then gets **worse**. **Proper fit**: training is strong, validation lags behind it but **flattens instead of falling**. Each diagnosis has its own remedies, and choosing among them is trial and error guided by the curves.
@@ -40,7 +40,7 @@ The distance between the last two is the **generalization gap**.
 
 *From the class recording, paraphrased.*
 
-- The lecture is new to the course and "won't be on your midterm"; it is there to help with the final project: training models with more confidence, diagnosing choices, and knowing the usual practices.
+- The lecture was new to the course in Fall 2026 and, in his words, "won't be on your midterm"; it is there to help with the final project: training models with more confidence, diagnosing choices, and knowing the usual practices.
 - Underfitting and overfitting are a balance between the model learning enough and the model learning patterns that do not represent the data. He treats it as something you observe in the curves, not through theory.
 - In underfitting you see almost **no generalization gap**: training and validation are about the same because the model is not learning much at all. His example: logistic regression on ImageWoof would sit near guessing level on both.
 - "Increase the size of the model" means different things for different models: more layers (depth), more channels per convolutional layer or more units (width), or a larger embedding dimension.
@@ -56,7 +56,7 @@ The distance between the last two is the **generalization gap**.
 > The loss landscape is a valley you explore blindfolded, feeling for the bottom (the same picture as in [[2-calculus-and-optimization/gradient-descent|gradient descent]]). With steps that are too large you do not fly off into space, but you hop from slope to slope and never get lower: an early plateau. With tiny steps you inch along and can get stuck in the first pothole.
 
 > [!exam] Said in class
-> Nov 10, 2026: Lecture 22 is **not** tested on Midterm 2 ("it won't be on your midterm"). The underlying ideas are still fair game through the in-scope lectures: overfitting and validation data (Lecture 11), dropout and augmentation (Lecture 16). Past exams asked about them: see below.
+> Nov 10, 2026: Lecture 22 was **not** part of the Fall 2026 Midterm 2 scope ("it won't be on your midterm"). The underlying ideas were still in scope through the earlier lectures: overfitting and validation data (Lecture 11), dropout and augmentation (Lecture 16). Past exams asked about them: see below.
 
 ## The three cases
 

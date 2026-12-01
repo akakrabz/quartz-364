@@ -1,7 +1,7 @@
 ---
 title: "CNN architectures: LeNet to ResNet"
 description: "The landmark image-classification CNNs and the one idea each contributed: LeNet-5 (1998), ImageNet and the ILSVRC challenge, AlexNet (2012: depth, ReLU, GPUs), VGG (2014: stacks of 3×3 kernels), GoogLeNet/Inception (2014: parallel branches and 1×1 bottlenecks) and ResNet (2015: residual connections), with layer-by-layer shapes and parameter counts worked by hand."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["CNN history", "LeNet", "LeNet-5", "AlexNet", "VGG", "VGG-16", "VGG-19", "GoogLeNet", "ResNet-18", "ResNet-34", "ImageNet", "ILSVRC", "top-5 error"]
 ---
 

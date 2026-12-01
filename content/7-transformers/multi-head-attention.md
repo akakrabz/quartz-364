@@ -1,7 +1,7 @@
 ---
 title: "Multi-head attention"
 description: "Running h smaller attention heads in parallel instead of one big one: the definition from the paper, per-head dimensions, concatenation and the output projection W_O, why several heads help (Table 3 of the paper), why the cost equals one full-width head, a shape trace and parameter count for the course's 4-head block, the course implementation and its redundant projection, and PyTorch's nn.MultiheadAttention and scaled_dot_product_attention."
-tags: [topic, transformers]
+tags: [topic, transformers, midterm-2]
 aliases: ["multi-head", "multihead attention", "attention heads", "W_O", "nn.MultiheadAttention"]
 ---
 
@@ -165,7 +165,7 @@ out, weights = mha(x, x, x, attn_mask=causal)    # self-attention
 > > 2. Per head: Q and K `Linear(128, 16)` = 2,064 each, V `Linear(256, 32)` = 8,224; ×8 = 98,816; plus $W_O$ `Linear(256, 256)` = 65,792; total 164,608.
 > > 3. Each head has its **own softmax**: the output is a sum of $h$ differently weighted averages, which a single softmax over one score matrix cannot reproduce in general. The two linear maps had no nonlinearity between them.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/spring-2026#problem-1--fact-or-cap-30-pts|Spring 2026 1(o)]]: several heads capture different relationships in parallel (True). The multi-head formula was printed on the [[9-midterm-2/fall-2025#the-formula-sheet-that-came-with-the-exam|Fall 2025 formula sheet]]. Drill: [[9-midterm-2/review-attention-and-transformers#multi-head-attention|multi-head review]].
 
 ## PyTorch docs

@@ -1,7 +1,7 @@
 ---
 title: "Learning-rate schedulers"
 description: "Why the learning rate is lowered during training, how torch.optim.lr_scheduler objects (StepLR, MultiStepLR, ExponentialLR, CosineAnnealingLR, ReduceLROnPlateau) change it, where scheduler.step() goes in the loop, how to read or set the current rate by hand, and Lecture 22's MultiStepLR experiment, where a tenfold drop at epoch 70 lifts validation BLEU by about 0.1."
-tags: [topic, training]
+tags: [topic, training, midterm-2]
 aliases: ["learning rate scheduler", "lr scheduler", "torch.optim.lr_scheduler", "StepLR", "MultiStepLR", "ReduceLROnPlateau", "CosineAnnealingLR", "learning rate decay", "learning rate scheduling", "warmup"]
 ---
 
@@ -66,7 +66,7 @@ for epoch in range(100):
 > Blindfolded in a valley, big steps carry you quickly down to a good area but then hop over every small dip in it. Tiny steps from the start would crawl and could get stuck in the first pothole. So: big steps first to find the good area, small steps later to explore its potholes. Restart schedules do the reverse for a moment, a big step to jump out of one sub-valley into another.
 
 > [!exam] Said in class
-> Nov 10, 2026: Lecture 22 is not on Midterm 2. Optimizers from Lectures 10–11 are in scope (Homework 4); see [[9-midterm-2/index|Midterm 2]].
+> Nov 10, 2026: Lecture 22 was left out of the Fall 2026 Midterm 2 scope; optimizers from Lectures 10–11 were in it (Homework 4). See [[9-midterm-2/index#scope|Midterm 2]].
 
 ## The common schedules
 

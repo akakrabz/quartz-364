@@ -1,5 +1,5 @@
 ---
-title: "Practice problems in the exam's style"
+title: "Midterm 1 practice problems"
 description: "Ten new Midterm 1 problems with folded answers checked by computation: a view-and-slice trace, shape prediction, a negative-odd mask, two gradient-descent steps, a graph with fan-out, linear-in-the-weights calls, normal equations by hand, logistic predictions, softmax and cross-entropy, and a find-the-bug loop."
 tags: [exam, midterm-1]
 aliases: ["Midterm 1 practice", "fresh practice"]

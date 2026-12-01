@@ -1,7 +1,7 @@
 ---
 title: "LSTM and GRU"
 description: "Gated recurrent cells: the LSTM's input, forget, cell and output gates and its additive cell-state update; the GRU's reset and update gates and interpolated hidden state; how gating keeps gradients alive over long sequences; nn.LSTM and nn.GRU in PyTorch; and the parameter counts of RNN, GRU and LSTM layers worked by hand."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["LSTM", "long short-term memory", "GRU", "gated recurrent unit", "cell state", "forget gate", "input gate", "output gate", "update gate", "reset gate", "nn.LSTM", "nn.GRU", "gating"]
 ---
 
@@ -234,7 +234,7 @@ Worked for the surname models ($d = 52$, $H = 64$, head `nn.Linear(128, 18)` $= 
 > [!solution]- Answer
 > $z_t = 1$: $h_t = h_{t-1}$ (state copied unchanged). $z_t = 0$: $h_t = n_t$ (state replaced by the candidate). In the LSTM, $f_t = 1$ with $i_t = 0$ gives $c_t = c_{t-1}$.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > True/false only: an LSTM's memory is a gated cell state, not skip connections between layers ([[9-midterm-2/fall-2024#problem-1--true-or-false-30-pts|Fall 2024 1(e)]]); LSTMs suffer less, not more, from vanishing gradients ([[9-midterm-2/spring-2025#problem-1--fact-or-cap-30-pts|Spring 2025 1(h)]]). The LSTM and GRU equations were printed on the [[9-midterm-2/fall-2025#the-formula-sheet-that-came-with-the-exam|Fall 2025 formula sheet]]. Drill: [[9-midterm-2/review-recurrent-networks#lstm-and-gru|LSTM and GRU review]].
 
 ## PyTorch docs

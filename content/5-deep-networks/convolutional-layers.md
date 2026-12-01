@@ -1,7 +1,7 @@
 ---
 title: "Convolutional layers (nn.Conv2d)"
 description: "Channels and kernel shapes, every nn.Conv2d argument, the output-size formula with padding, stride and dilation, parameter counting for conv, linear and pooling layers, receptive fields with the jump recursion, and three ways to build a CNN in PyTorch, all with worked examples from Lectures 15 and 16."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["Conv2d", "nn.Conv2d", "convolutional layer", "conv layer", "output size formula", "padding", "stride", "dilation", "groups", "depthwise convolution", "receptive field", "parameter count", "channels", "feature map", "CNN", "convolutional neural network"]
 ---
 
@@ -69,7 +69,7 @@ In the figure, a $6\times6\times3$ input meets two $3\times3\times3$ filters; ea
 > A normal kernel only "talks" to the pixels right next to it. Dilation is skipping a neighbor you are not on good terms with and talking to the next one: the kernel's reach grows, its number of weights does not.
 
 > [!exam] Said in class
-> Computing the output shape of a layer "probably would be on the exam": know the formula. Homework 5's pencil-and-paper exercises ask for output dimensions, trainable-parameter counts and receptive fields of given convolutional layers.
+> He said that computing the output shape of a layer "probably would be on the exam": know the formula. Homework 5's pencil-and-paper exercises ask for output dimensions, trainable-parameter counts and receptive fields of given convolutional layers.
 
 ## Output size
 
@@ -324,7 +324,7 @@ To inspect a model layer by layer, the lecture's `summary` helper registers [for
 > - **Receptive field vs output size.** They are different quantities: stride shrinks the output and *grows* the receptive field.
 > - **Ignoring the jump** after a pool or strided layer when computing receptive fields.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/fall-2024#problem-4--a-convolutional-layer-and-a-max-pool-15-pts|Fall 2024 Q4(a)–(b)]]: a $5\times5$ convolution takes $40\times40$ to $36\times36$ and has 1,200 weights without bias. [[9-midterm-2/fall-2025#problem-2--layer-shapes-and-augmentations-17-pts|Fall 2025 Q2(a)]]: which of five layers turn $30\times30$ into $10\times10$. [[9-midterm-2/spring-2026#problem-1--fact-or-cap-30-pts|Spring 2026 1(a)]]: "same" padding needs an odd kernel. [[9-midterm-2/fall-2025#problem-5--mlp-cnn-or-vision-transformer-23-pts|Fall 2025 Q5(d)]]: a first-layer output sees only a $K\times K$ window. Drill: [[9-midterm-2/review-sizes-and-parameters|sizes and parameter counts]].
 
 ## PyTorch docs

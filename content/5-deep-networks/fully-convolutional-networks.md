@@ -1,7 +1,7 @@
 ---
 title: "Fully convolutional networks and U-Net"
 description: "Networks with no fully connected layers, whose output is an image: 1×1 convolutions as per-pixel linear layers, upsampling (nearest, bilinear) and transposed convolution worked out with numbers, the encoder-decoder, and U-Net's concatenating skip connections, with Lecture 16's shapes, parameter counts and results."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["FCN", "fully convolutional network", "U-Net", "UNet", "encoder-decoder", "transposed convolution", "ConvTranspose2d", "deconvolution", "upsampling", "nn.Upsample"]
 ---
 

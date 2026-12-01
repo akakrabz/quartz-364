@@ -1,7 +1,7 @@
 ---
 title: "Convolution"
 description: "Why an MLP ignores the spatial structure of images, convolution as sliding template matching, 1-D convolution vs cross-correlation worked by hand (and what F.conv1d / nn.Conv2d really compute), 2-D convolution, locality and weight sharing, translation equivariance, and learning a filter with gradient descent."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["cross-correlation", "correlation", "template matching", "filter", "kernel", "weight sharing", "locality", "translation equivariance", "equivariance", "conv1d"]
 ---
 
@@ -233,7 +233,7 @@ The CNN trained on 6,000 images beats the MLP trained on 20,000: the right assum
 > - **Index direction.** Convolution pairs $x[k]$ with $h[n-k]$ (opposite directions); cross-correlation pairs $x[n+k]$ with $h[k]$ (same direction).
 > - **Equivariance is not invariance.** Convolution moves features with the object; only global pooling discards *where*.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/spring-2026#problem-3--lifes-a-pool-dive-in-10-pts|Spring 2026 Q3]]: a $3\times3$ convolution with stride 2 on a $5\times5$ input, by hand. [[9-midterm-2/spring-2025#problem-1--fact-or-cap-30-pts|Spring 2025 1(c), (j)]]: weight sharing as true/false. [[9-midterm-2/spring-2026#problem-1--fact-or-cap-30-pts|Spring 2026 1(b)]]: scrambled pixels and an MLP. Drill: [[9-midterm-2/review-sizes-and-parameters#one-window-at-a-time|one window at a time]].
 
 ## PyTorch docs

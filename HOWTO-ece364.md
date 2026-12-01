@@ -56,19 +56,23 @@ content/6-midterm-1/                   the four past Midterm 1s worked, review b
 content/7-transformers/                L18-L21: embeddings, tokenization, seq2seq RNNs, attention, the Transformer, paper guide,
                                        PyTorch's Transformer layers, text classification with <CLS>, Vision Transformer
 content/8-diffusion-models/            beyond the lectures (on request): diffusion / score-based image generation, sourced from papers
-content/9-midterm-2/                   scope and exam hints from class, the four practice Midterm 2s worked (skipped parts folded and
-                                       marked), six review-by-type pages, formula sheet, T/F bank, practice, skipped topics, errata
+content/9-midterm-2/                   same shape as 6-midterm-1: the four past Midterm 2s worked (parts outside the Fall 2026 scope kept
+                                       in place and marked), review by problem type, formula sheet, T/F bank, practice, skipped topics,
+                                       errata; plus L23 (the in-class review and the learning objectives). The hub ends with the record
+                                       of what was announced for the Fall 2026 exam (logistics, scope, format, formula sheet, hints)
 content/images/                        lecture figures, named lNN-<name>.png after the notebook folder they came from
 tools/                                 spec, checkers, figure generators (see §5)
 ```
 
 The site is organized by topic, not by lecture; `lectures.md` maps back. Lecture numbers are the `py-complete/LectureN` folder numbers (the CNN notebooks call themselves Lectures 17 and 18 in their headers). The Explorer order (topic units by folder prefix, exam folders last, pages in course order) is set in `quartz.ts`: add new pages to its list.
 
+The two exam sections are kept parallel: the same hub sections in the same order (In one breath; The past exams, worked; Where the points have been; If you only have an hour; Review by problem type; Sources), the same page order in the Explorer and on the home page (exams, reviews, formula sheet, T/F bank, practice, Spring-only or skipped topics, errata; Midterm 2's Lecture 23 page last), and the same titles with the exam's name in them. Anything about one semester's exam (date, what was announced) goes in the hub's italic first line or, for Midterm 2, in its last section "Fall 2026: what was announced", written in the past tense.
+
 ## 4. Writing conventions (so new pages match)
 
 `tools/SPEC.md` is the full spec every page was written to; the short version:
 
-- **Topic pages**: frontmatter `title`, `description`, `tags` (`topic`, a unit tag `foundations | calculus | linear-models | training | deep-nets | transformers`, and `midterm-1` for Lectures 2-9), `aliases`. Exam pages are tagged `exam` plus `midterm-1` or `midterm-2`. Then an italic meta line (lectures, unit, prerequisites), `> [!abstract] In one breath`, `## What it is`, `## What you should know` (the review checklist), topic sections with math, figures and notebook code, `> [!trap]` and `> [!exam]` callouts, `## PyTorch docs`, and `Related:` as the last line.
+- **Topic pages**: frontmatter `title`, `description`, `tags` (`topic`, a unit tag `foundations | calculus | linear-models | training | deep-nets | transformers`, and `midterm-1` for Lectures 2-9 or `midterm-2` for Lectures 10-11 and 14-21), `aliases`. Exam pages are tagged `exam` plus `midterm-1` or `midterm-2`. Then an italic meta line (lectures, unit, prerequisites), `> [!abstract] In one breath`, `## What it is`, `## What you should know` (the review checklist), topic sections with math, figures and notebook code, `> [!trap]` and `> [!exam]` callouts, `## PyTorch docs`, and `Related:` as the last line.
 - **Code** comes from the lecture notebooks (trimmed); printed output only where the notebook printed it or it can be derived by hand. Comments of 7 words or fewer.
 - **PyTorch links**: `https://docs.pytorch.org/docs/stable/generated/<full.name>.html` for APIs, `.../stable/<page>.html#<anchor>` for topic pages (e.g. `data.html#torch.utils.data.DataLoader`). Note `nn.Flatten` lives at `generated/torch.nn.modules.flatten.Flatten.html`.
 - **Math**: `$…$` inline, `$$…$$` on their own lines (prefixed with `> ` inside callouts). No macros; inside tables use `\lvert…\rvert` and `\mid`, never a bare `|`.
@@ -96,6 +100,20 @@ git clone --depth 1 --filter=blob:none --sparse -b release/0.29 https://github.c
 ```
 
 ## 6. What's here
+
+Build 7, 2026-11-22 — the Midterm 2 section settled after the exam (Tue Nov 17, 2026). Organisation and wording only: no mathematics, solution or number changed, and no file or folder was renamed.
+
+- **Parallel to Midterm 1.** The Midterm 2 hub has the Midterm 1 hub's sections in the same order (In one breath; The past exams, worked; Where the points have been; If you only have an hour; Review by problem type; Sources). What was announced for the Fall 2026 exam (logistics, scope, format and formula sheet, every hint flagged in class) is gathered after them in one section, "Fall 2026: what was announced", in the past tense; the anchors `#scope`, `#format-and-formula-sheet` and `#everything-flagged-in-class` still resolve. The home page lists the two sections together (Midterm 1, then Midterm 2, the same three lines; Midterm 2 adds Lecture 23), and the Explorer order in `quartz.ts` puts `lecture-23-review` after the pages the two folders share. Three Midterm 1 pages whose titles had no exam name got one ("Midterm 1 true/false bank", "Midterm 1 practice problems", "Typos and slips in the Midterm 1 sources"), and the Midterm 1 hub links to Midterm 2. The pages of Lectures 10–11 and 14–21 (36 topic pages and the unit 4, 5 and 7 index pages; not the two Lecture 22 pages) are tagged `midterm-2`, as Lectures 1–9 are tagged `midterm-1`.
+- **Countdown retired.** The four exams are "past exams", not "practice exams", everywhere (22 topic-page callouts are now "On the past Midterm 2 exams"). Fall 2026 specifics are in the past tense on the hub, the Lecture 23 page (its "Using this in the days left" plan was removed; the write-up and the 40 learning objectives stay), the formula-sheet page (one callout for the Fall 2026 sheet as described in class; "Expect it on the sheet" became "Given on the sheet"), the four exam pages, skipped topics (retitled), errata, the T/F bank, five review pages, the home page, `lectures.md`, the unit 4, 5 and 7 index pages, and the lecture notes of 12 topic pages (their "Said in class" callouts, and a few lines that spoke of the exam or of later lectures as still to come). `tools/SPEC.md` has the conventions.
+- **Checked:** `tools/check.py` passes on 109 pages (2,488 links, 8,219 KaTeX expressions, the same expression count as Build 6) and `tools/verify_mt2.py` passes. Compared with a copy of `content/` taken before editing, no math expression, code block, inline code or figure differs on any page; the numbers that differ in the prose are dates, years and lecture or folder numbers in new wording and links, and those of the removed plan. A search of `content/` for wording that treats Midterm 2 as still to come finds only quotations inside the record.
+- **Not known, not done:** what was on the Fall 2026 exam, the scores and the formula sheet itself are not in the course folder, and the site says nothing about them. No independent review of the rewording; the Quartz build was not run here; `tools/verify_mt2_torch.py` was not re-run (nothing it checks was edited).
+
+Build 6, 2026-11-13 — Lecture 23, the Midterm 2 review.
+
+- **New page** `content/9-midterm-2/lecture-23-review.md`, from the Nov 12 recording (`transcript/695158383 …`) and `py-complete/Lecture23/L23_Midterm_2_Review.ipynb`: what was said about the exam, the notebook's 40 learning objectives (five blocks) each mapped to its page, how the class time was spent, the points made while reviewing PyTorch classes, Transformers and CNNs, and the two questions students asked. The notebook restates Lectures 10–21 and reuses their figures, so no topic page changed and no figure was added.
+- **Folded into existing pages:** the Midterm 2 hub (logistics, scope confirmation, format, eleven new rows in "Everything flagged in class", sources), the formula-sheet page (his Nov 12 list of what the note sheet holds; the receptive field is on it), Fall 2025 Problem 4 (the one problem he recommended by name), `lectures.md` (row 23) and the Explorer order in `quartz.ts`.
+- **Checked:** `tools/check.py` passes on 109 pages (2,479 links, 8,219 KaTeX expressions). Statements on the new page come from the transcript or the notebook; quoted phrases were copied from the transcript. One slip in the lecture is marked on the page ("Homework 7" for the Yahoo Answers classifier, which is in this semester's Homework 6).
+- **Not done:** no independent review of the new page; the Quartz build was not run here. **Still missing from the course folder:** the note sheet itself and the Nov 11 announcement email. If the notebook is re-uploaded with corrected lecture numbers, nothing here depends on the old numbers.
 
 Build 5, 2026-11-10 — Lectures 21–22 and the Midterm 2 section.
 

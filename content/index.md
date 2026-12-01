@@ -9,8 +9,7 @@ Notes for **ECE 364 — Programming Methods for Machine Learning** (University o
 > [!tip] How to use this site
 > - Start a topic from its **unit page** below, or go from a lecture to its topics with [[lectures|Lectures → topics]].
 > - Every topic page opens with **In one breath** (the whole idea) and **What you should know** (the checklist to review), and ends with the **PyTorch docs** it uses. Pages for Lectures 14–22 also have **From the lecture**: the lecturer's main points, calculation shortcuts, analogies and exam hints, from the class recordings.
-> - The **[[9-midterm-2/index|Midterm 2]]** section (exam on Tue Nov 17, 2026) has the announced scope, the four practice exams worked problem by problem with the excluded parts marked, review pages by problem type, a true/false bank and a formula sheet.
-> - The **[[6-midterm-1/index|Midterm 1]]** section has every past Midterm 1 worked problem by problem, the formula sheet and a true/false bank.
+> - The **[[6-midterm-1/index|Midterm 1]]** and **[[9-midterm-2/index|Midterm 2]]** sections are built the same way: the four past exams worked problem by problem, review pages by problem type, a formula sheet, a true/false bank and practice problems. Midterm 2 also has the [[9-midterm-2/lecture-23-review|Lecture 23 review]] with the learning objectives, and marks the parts of its past exams that were outside the Fall 2026 scope.
 > - Hover a link for a preview; the graph view (top right) shows how topics connect.
 
 ## Course map
@@ -42,14 +41,15 @@ The machinery every model uses: [[4-pytorch-training/nn-module|nn.Module]] · [[
 ### [[8-diffusion-models/index|8 · Diffusion models]] — beyond the lectures
 How image generators reverse a noising process: [[8-diffusion-models/brownian-motion-and-forward-diffusion|Forward diffusion]] · [[8-diffusion-models/reverse-time-sde-and-score-matching|Reverse-time SDE and score matching]] · [[8-diffusion-models/ddpm|DDPM]] · [[8-diffusion-models/fast-sampling-ddim-and-ode-solvers|Fast sampling]] · [[8-diffusion-models/guidance-and-latent-diffusion|Guidance and latent diffusion]] · [[8-diffusion-models/flow-matching-and-rectified-flow|Flow matching]] · [[8-diffusion-models/modern-image-generators|Modern image generators]]
 
-### [[9-midterm-2/index|9 · Midterm 2]] — Tue Nov 17, 2026 · practice exams, worked
-Scope: HW 4–6 and Lectures 10–11, 14–21 (MLPs, CNNs, RNNs, Transformers); a formula sheet is provided.
-- **Practice exams, worked:** [[9-midterm-2/fall-2024|Fall 2024]] · [[9-midterm-2/spring-2025|Spring 2025]] · [[9-midterm-2/fall-2025|Fall 2025]] · [[9-midterm-2/spring-2026|Spring 2026]]
-- **By problem type:** [[9-midterm-2/review-sizes-and-parameters|Sizes and parameter counts]] · [[9-midterm-2/review-pytorch-modules|Writing modules and data pipelines]] · [[9-midterm-2/review-recurrent-networks|Recurrent networks]] · [[9-midterm-2/review-attention-and-transformers|Attention and Transformers]] · [[9-midterm-2/review-training-and-activations|Training behaviour and activations]] · [[9-midterm-2/review-choosing-models|Choosing a model]]
-- **Drill:** [[9-midterm-2/formula-sheet|Formula sheet]] · [[9-midterm-2/true-false|True/false bank]] · [[9-midterm-2/practice-problems|Practice problems]] · [[9-midterm-2/skipped-topics|Skipped topics]] · [[9-midterm-2/errata|Typos in the sources]]
-
 ### [[6-midterm-1/index|6 · Midterm 1]] — past exams, worked
 Scope: Lectures 2–9 and HW 1–3.
 - **Past exams, worked:** [[6-midterm-1/fall-2024|Fall 2024]] · [[6-midterm-1/spring-2025|Spring 2025]] · [[6-midterm-1/fall-2025|Fall 2025]] · [[6-midterm-1/spring-2026|Spring 2026]]
 - **By problem type:** [[6-midterm-1/review-tensors|Tensors and views]] · [[6-midterm-1/review-gradient-descent|Matrix calculus and GD by hand]] · [[6-midterm-1/review-computational-graphs|Computational graphs]] · [[6-midterm-1/review-autograd|Autograd and find-the-bug]] · [[6-midterm-1/review-linear-regression|Linear regression]] · [[6-midterm-1/review-logistic-regression|Logistic regression]]
 - **Drill:** [[6-midterm-1/formula-sheet|Formula sheet]] · [[6-midterm-1/true-false|True/false bank]] · [[6-midterm-1/practice-problems|Practice problems]] · [[6-midterm-1/spring-only-topics|Spring-only topics]] · [[6-midterm-1/errata|Typos in the sources]]
+
+### [[9-midterm-2/index|9 · Midterm 2]] — past exams, worked
+Scope: Lectures 10–11, 14–21 and HW 4–6 (MLPs, CNNs, RNNs, Transformers).
+- **Past exams, worked:** [[9-midterm-2/fall-2024|Fall 2024]] · [[9-midterm-2/spring-2025|Spring 2025]] · [[9-midterm-2/fall-2025|Fall 2025]] · [[9-midterm-2/spring-2026|Spring 2026]]
+- **By problem type:** [[9-midterm-2/review-sizes-and-parameters|Sizes and parameter counts]] · [[9-midterm-2/review-pytorch-modules|Writing modules and data pipelines]] · [[9-midterm-2/review-recurrent-networks|Recurrent networks]] · [[9-midterm-2/review-attention-and-transformers|Attention and Transformers]] · [[9-midterm-2/review-training-and-activations|Training behaviour and activations]] · [[9-midterm-2/review-choosing-models|Choosing a model]]
+- **Drill:** [[9-midterm-2/formula-sheet|Formula sheet]] · [[9-midterm-2/true-false|True/false bank]] · [[9-midterm-2/practice-problems|Practice problems]] · [[9-midterm-2/skipped-topics|Skipped topics]] · [[9-midterm-2/errata|Typos in the sources]]
+- **Review lecture:** [[9-midterm-2/lecture-23-review|Lecture 23, with the learning objectives]]

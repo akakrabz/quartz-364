@@ -1,7 +1,7 @@
 ---
 title: "Bidirectional and stacked RNNs"
 description: "Two ways to enrich a basic RNN: a bidirectional RNN reads the sequence forwards and backwards with separate weights and combines both hidden states; a stacked RNN feeds each layer's output into another recurrent layer. Equations, from-scratch code, the surname results, parameter counts, and how nn.RNN(num_layers, bidirectional=True) lays out output and h_n."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["bidirectional RNN", "bi-directional RNN", "BiRNN", "stacked RNN", "multi-layer RNN", "deep RNN", "num_layers", "bidirectional=True"]
 ---
 
@@ -251,7 +251,7 @@ The LSTM and GRU versions of the same model multiply the RNN part by 4 and 3: [[
 > [!solution]- Answer
 > Unidirectional: each decision must be made when the beat arrives, without future beats. Stacking is allowed (it adds depth at each step, not future context) and may help if one layer is not expressive enough.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/fall-2025#problem-1--true-or-false-30-pts|Fall 2025 1(j)]]: the two directions of a bidirectional layer do **not** share parameters. Drill: [[9-midterm-2/review-recurrent-networks#counting-parameters|counting RNN parameters]].
 
 ## PyTorch docs

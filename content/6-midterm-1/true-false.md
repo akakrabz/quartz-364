@@ -1,5 +1,5 @@
 ---
-title: "True/false bank"
+title: "Midterm 1 true/false bank"
 description: "Thirty-four true/false statements for Midterm 1 with folded one-line answers: every T/F item from Fall 2025 and Spring 2026 (marked ★) plus in-scope lecture points on tensors, gradient descent, backpropagation, autograd, linear and ridge regression, and logistic and multi-class classification."
 tags: [exam, midterm-1]
 aliases: ["T/F bank", "true false bank"]

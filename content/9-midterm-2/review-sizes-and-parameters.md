@@ -18,7 +18,7 @@ $$
 n_{out}=\left\lfloor\frac{n+2p-K}{s}\right\rfloor+1 .
 $$
 
-It holds for `nn.Conv2d` and for pooling (pooling: $p = 0$ unless stated, and `stride` defaults to the kernel size). Height and width are computed separately. The lecturer said on Nov 10 that this formula will be **given** on the formula sheet; the work is using it without slips.
+It holds for `nn.Conv2d` and for pooling (pooling: $p = 0$ unless stated, and `stride` defaults to the kernel size). Height and width are computed separately. The formula was **given** on the [[9-midterm-2/fall-2025#the-formula-sheet-that-came-with-the-exam|Fall 2025 formula sheet]], and on Nov 10, 2026 the lecturer said it would be given again; the work is using it without slips.
 
 | Where | Layer | Input | Computation | Output |
 |---|---|---|---|---|
@@ -85,7 +85,7 @@ Past instances:
 | [[9-midterm-2/spring-2025#problem-4--who-wants-to-be-a-parameterionaire-10-pts\|Sp25 4(b)]] | `Linear(8,16)`, `Linear(16,4)` | $144 + 68 = 212$ |
 | [[9-midterm-2/spring-2026#problem-4--who-wants-to-be-a-parameterionaire-10-pts\|Sp26 4(b)]] | `Linear(10,12)`, `Linear(12,6, bias=False)`, `Linear(6,3)` | $132 + 72 + 21 = 225$ |
 
-**A whole CNN, layer by layer** (Homework 5, Problem 1(c)). The practice exams count one layer at a time; this is the same skill on a full model: three bias-free convolutions with ReLUs, global average pooling, and a linear layer for 5 classes.
+**A whole CNN, layer by layer** (Homework 5, Problem 1(c)). The past exams count one layer at a time; this is the same skill on a full model: three bias-free convolutions with ReLUs, global average pooling, and a linear layer for 5 classes.
 
 | Layer | Count | Parameters |
 |---|---|---|
@@ -118,7 +118,7 @@ For pooling or convolution by hand:
 
 ## Receptive field
 
-How large a patch of the input one activation depends on. No practice exam asks for a receptive field, but Homework 5 (Problem 2) does, and the lecturer listed it in class with output sizes and parameter counts, so the three homework cases are worked here. With $r_0 = j_0 = 1$, for each layer with kernel $k_l$ and stride $s_l$:
+How large a patch of the input one activation depends on. No past exam asks for a receptive field, but Homework 5 (Problem 2) does, and the lecturer listed it in class with output sizes and parameter counts, so the three homework cases are worked here. With $r_0 = j_0 = 1$, for each layer with kernel $k_l$ and stride $s_l$:
 
 $$
 r_l=r_{l-1}+(k_l-1)\,j_{l-1},\qquad j_l=j_{l-1}\,s_l .

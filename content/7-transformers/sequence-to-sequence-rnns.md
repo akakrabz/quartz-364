@@ -1,7 +1,7 @@
 ---
 title: "Sequence-to-sequence RNNs"
 description: "Sequence transduction and English→French translation with an encoder–decoder GRU (Lecture 19): the dataset with <SOS>/<EOS> tokens and multiple reference translations, the context vector, teacher forcing, greedy decoding, how the loss lines up predictions with targets, the BLEU score worked by hand, the four saved runs (uni/bidirectional × with/without teacher forcing), and the three limitations that motivate the Transformer."
-tags: [topic, transformers]
+tags: [topic, transformers, midterm-2]
 aliases: ["seq2seq", "sequence-to-sequence", "S2S RNN", "sequence transduction", "machine translation", "teacher forcing", "context vector", "BLEU", "BLEU score", "encoder-decoder RNN"]
 ---
 
@@ -276,7 +276,7 @@ The lecture names three problems with S2S RNNs; each is the reason for a Transfo
 > > 3. The decoder generates left to right; reading the output backwards would require words it has not produced yet.
 > > 4. None. It stabilizes and speeds up training, but the decoder still runs step by step, still keeps everything in its hidden state, and still sees the source only through the context vector.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/fall-2025#problem-1--true-or-false-30-pts|Fall 2025 1(i)]]: in sequence transduction the input and output lengths need **not** match. BLEU is never computed by hand (said in class). Drill: [[9-midterm-2/review-recurrent-networks|recurrent networks]].
 
 ## PyTorch docs

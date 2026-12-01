@@ -1,6 +1,6 @@
 ---
 title: "Spring 2026 Midterm 2 — worked"
-description: "ECE 364 Midterm 2, Spring 2026 (the other section), every in-scope problem restated with a folded worked solution: nine true/false statements on padding, MLPs vs CNNs, eval mode, tokenization and attention, telling SGD from gradient descent by the path of the parameters, a 3×3 convolution with stride 2 by hand, shapes and parameters of a three-layer MLP with one bias switched off, a two-unit ReLU network for |x|, and a Transformer encoder layer written as an nn.Module. The parts the course staff excluded this semester are kept in place and marked as skipped."
+description: "ECE 364 Midterm 2, Spring 2026 (the other section), every in-scope problem restated with a folded worked solution: nine true/false statements on padding, MLPs vs CNNs, eval mode, tokenization and attention, telling SGD from gradient descent by the path of the parameters, a 3×3 convolution with stride 2 by hand, shapes and parameters of a three-layer MLP with one bias switched off, a two-unit ReLU network for |x|, and a Transformer encoder layer written as an nn.Module. The parts on the course staff's Fall 2026 skip list are kept in place and marked as skipped."
 tags: [exam, midterm-2]
 aliases: ["Spring 2026 Midterm 2", "MT2 Spring 2026", "Midterm 2 Spring 2026"]
 ---
@@ -11,7 +11,7 @@ aliases: ["Spring 2026 Midterm 2", "MT2 Spring 2026", "Midterm 2 Spring 2026"]
 > The same template as [[9-midterm-2/spring-2025|Spring 2025]] with new numbers: fifteen true/false items (30), then 10 points each for **SGD vs gradient descent** from a picture, a **convolution by hand**, **shapes and parameters** of an MLP, and a **ReLU network for $\lvert x\rvert$**. The 15-point code problem is one **Transformer encoder layer**: a feed-forward module, then attention, two skip connections and two layer norms in the right order.
 
 > [!note] Skipped parts
-> The course staff's list for Fall 2026: skip **1(d), (e), (g), (h), (i), (k) and all of Problem 6** (PCA, K-Means, GMMs, GANs, object detection). They are **not on our Midterm 2**. Those parts are kept in their place below and marked **[skipped]**, with the official answer and a one-line reason; they are also listed on [[9-midterm-2/skipped-topics|skipped topics]]. In scope: 18 of the 30 true/false points and Problems 2, 3, 4, 5 and 7 (73 points).
+> The course staff's list for Fall 2026: skip **1(d), (e), (g), (h), (i), (k) and all of Problem 6** (PCA, K-Means, GMMs, GANs, object detection). They were **outside the Fall 2026 Midterm 2 scope**. Those parts are kept in their place below and marked **[skipped]**, with the official answer and a one-line reason; they are also listed on [[9-midterm-2/skipped-topics|skipped topics]]. In scope: 18 of the 30 true/false points and Problems 2, 3, 4, 5 and 7 (73 points).
 
 Solutions are folded: try each problem first. Every number was rechecked by script (`tools/verify_mt2.py`, and with PyTorch in `tools/verify_mt2_torch.py`) and agrees with the official solutions.
 
@@ -69,7 +69,7 @@ Solutions are folded: try each problem first. Every number was rechecked by scri
 >
 > **(i) False.** **[skipped]** Each is trained against the other.
 >
-> **(j) True** (key). "Internal covariate shift" is the batch-norm paper's name for the way the distribution of a layer's inputs keeps changing as the layers before it are updated; normalizing each layer's inputs was proposed to reduce it. The phrase does not appear in this semester's notebooks or class recordings, so this item is the Spring section's wording of "batch norm stabilizes training".
+> **(j) True** (key). "Internal covariate shift" is the batch-norm paper's name for the way the distribution of a layer's inputs keeps changing as the layers before it are updated; normalizing each layer's inputs was proposed to reduce it. The phrase does not appear in the Fall 2026 notebooks or class recordings, so this item is the Spring section's wording of "batch norm stabilizes training".
 >
 > **(k) True.** **[skipped]**
 >

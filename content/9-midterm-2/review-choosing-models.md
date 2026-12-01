@@ -41,7 +41,7 @@ Evidence from the course for the rows:
 | Images: per-pixel output | [[5-deep-networks/fully-convolutional-networks\|FCN / U-Net]] | the output is an image; skip connections keep detail | judge with [[5-deep-networks/semantic-segmentation\|IoU]], not pixel accuracy |
 | A sequence → one label | [[5-deep-networks/recurrent-neural-networks\|RNN]] / [[5-deep-networks/lstm-and-gru\|LSTM, GRU]] reading the last state, [[5-deep-networks/bidirectional-and-stacked-rnns\|bidirectional]] if the whole sequence is available; or a [[7-transformers/text-classification-with-transformers\|Transformer encoder with `<CLS>`]] | both handle variable length | long-range memory in plain RNNs; compare with the majority-class baseline |
 | A sequence → a sequence of another length | [[7-transformers/sequence-to-sequence-rnns\|seq2seq RNN]] → [[7-transformers/transformer-architecture\|encoder–decoder Transformer]] | the encoder reads, the decoder writes until `<EOS>` | the single context vector of the RNN version |
-| A sequence of images (video) | a recurrent layer whose matrix products are replaced by convolutions | keeps the image structure inside the recurrence (the lecturer's example on Nov 10, from Homework 6) | the hidden state is then a feature map, not a vector |
+| A sequence of images (video) | a recurrent layer whose matrix products are replaced by convolutions | keeps the image structure inside the recurrence (the lecturer's example on Nov 10, 2026, from Homework 6) | the hidden state is then a feature map, not a vector |
 
 ## How past exams asked
 
@@ -67,7 +67,7 @@ Evidence from the course for the rows:
 A "can" answer and an "appropriate" answer are different. An MLP **can** classify images; a CNN is **appropriate** because local kernels and shared weights use what is known about images (Lecture 15, FashionMNIST: 88.8% for a small CNN against 84.7% for the MLP). A Transformer **can** read a short fixed vector; nothing is gained by it.
 
 > [!exam] Said in class
-> The stress on *appropriate* is his: know not just which models you can use for a task but which are appropriate, and why. On Nov 10, 2026 he repeated it for the final project: for a given task, for example with audio, there may be reason to consider an MLP, an RNN, a CNN, a Transformer, or a combination, and he pointed to the homework question that puts a convolution inside an RNN for sequences of images. The same day he listed the exam's main topics as exactly these four families. See [[9-midterm-2/index|Midterm 2]].
+> The stress on *appropriate* is the lecturer's: know not just which models you can use for a task but which are appropriate, and why. On Nov 10, 2026 he repeated it for the final project: for a given task, for example with audio, there may be reason to consider an MLP, an RNN, a CNN, a Transformer, or a combination, and he pointed to the homework question that puts a convolution inside an RNN for sequences of images. The same day he listed the main topics of the Fall 2026 Midterm 2 as exactly these four families. See [[9-midterm-2/index#scope|the announced scope]].
 
 > [!trap] Common mistakes
 > - **"CNNs work on any image size"** without the condition: only with global pooling (or another size-independent head) before the classifier.

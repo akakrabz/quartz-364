@@ -30,7 +30,7 @@ aliases: ["Midterm 2 errata", "Midterm 2 typos"]
 
 | where | it says | correct |
 |---|---|---|
-| schedule line for the exam | "11/17/2025 Midterm 2 (in class)" | **Tuesday, Nov 17, 2026**: the year is a leftover; this is the Fall 2026 offering, and the lecturer said on Nov 5 that the exam is "a week from Tuesday", ahead of fall break. |
+| schedule line for the exam | "11/17/2025 Midterm 2 (in class)" | **Tuesday, Nov 17, 2026**: the year is a leftover; this is the Fall 2026 offering, and the lecturer said on Nov 5 that the exam would be "a week from Tuesday", ahead of fall break. |
 
 ## Lecture 21 and 22 notebooks
 

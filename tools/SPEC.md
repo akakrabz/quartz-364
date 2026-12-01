@@ -23,7 +23,7 @@ content/
   5-deep-networks/              L14-L17
   6-midterm-1/                  past exams, worked; formula sheet; T/F bank
   7-transformers/               L18 onward (embeddings, tokenization, then attention/transformers)
-  9-midterm-2/                  practice Midterm 2s, worked; review by problem type; formula sheet; T/F bank
+  9-midterm-2/                  past Midterm 2s, worked; review by problem type; formula sheet; T/F bank (same shape as 6-midterm-1)
   8-diffusion-models/           beyond the lectures: diffusion / score-based image generation and newer methods
 ```
 
@@ -119,7 +119,13 @@ which lectures it covers).
 9-midterm-2/  (same shape as 6-midterm-1; scope: HW 4-6, Lectures 10-11 and 14-21)
 - index, fall-2024, spring-2025, fall-2025, spring-2026, review-sizes-and-parameters, review-pytorch-modules, review-recurrent-networks,
   review-attention-and-transformers, review-training-and-activations, review-choosing-models, formula-sheet, true-false,
-  practice-problems, skipped-topics, errata
+  practice-problems, skipped-topics, errata, lecture-23-review (the in-class review of Nov 12, 2026 with the learning objectives)
+- The two exam sections are kept parallel. Hub sections, in this order: In one breath, The past exams, worked, Where the points have been,
+  If you only have an hour, Review by problem type, Sources. The Midterm 2 hub has one more section before Sources,
+  "Fall 2026: what was announced": the record (past tense) of the scope, format, formula sheet and hints given in class. Statements about
+  a particular semester's exam go there or in the italic meta line, not into the lasting sections.
+- Page titles carry the exam's name where the two sections would otherwise collide ("Midterm 2 true/false bank", "Midterm 2 practice
+  problems", "Typos and slips in the Midterm 2 sources", "Midterm 2 formula sheet"); the four exams are "past exams", not "practice exams".
 - Parts on the course staff's skip list stay in their place on the exam pages, marked `**[skipped]**` after the part letter in the question and
   in the solution (whole problems: in the callout title), with the full statement, the official answer and a one-line reason. A
   `> [!note] Skipped parts` callout at the top of the page lists them. They are not used on the review pages or in the T/F bank.
@@ -131,7 +137,7 @@ which lectures it covers).
 ---
 title: "Gradient descent"
 description: "One specific sentence: what the page covers (shown in previews and search)."
-tags: [topic, calculus, midterm-1]          # topic + unit tag (foundations | calculus | linear-models | training | deep-nets | transformers | diffusion); midterm-1 if in Lectures 2-9 / HW 1-3
+tags: [topic, calculus, midterm-1]          # topic + unit tag (foundations | calculus | linear-models | training | deep-nets | transformers | diffusion); midterm-1 if in Lectures 2-9 / HW 1-3; midterm-2 if in Lectures 10-11, 14-21 / HW 4-6
 aliases: ["gradient descent", "GD", "learning rate"]
 ---
 
@@ -152,7 +158,7 @@ Derivations, worked examples with numbers, diagrams, code.
 > [!trap] Common mistakes
 > - ...
 
-> [!exam] On the exams        # only where past exams tested it; link to 6-midterm-1 pages
+> [!exam] On the exams        # only where past exams tested it; link to 6-midterm-1 pages (Midterm 2 items: a callout titled "On the past Midterm 2 exams", linking to 9-midterm-2 pages)
 > ...
 
 ## PyTorch docs

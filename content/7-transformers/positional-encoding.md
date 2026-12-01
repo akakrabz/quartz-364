@@ -1,7 +1,7 @@
 ---
 title: "Positional encoding"
 description: "Why attention alone cannot tell word order (self-attention is permutation-equivariant, cross-attention permutation-invariant), how a positional vector added to each embedding fixes it, the paper's sinusoidal encoding and the slightly different lecture formula, why sinusoids make relative positions linear, learned positional embeddings, and the Lecture 20 ablation: sinusoidal ≈ learned > none."
-tags: [topic, transformers]
+tags: [topic, transformers, midterm-2]
 aliases: ["positional encodings", "positional embedding", "sinusoidal positional encoding", "position encoding", "permutation equivariance"]
 ---
 
@@ -175,7 +175,7 @@ Lecture 20 trained the Full Transformer three ways (saved results, 1 million tra
 > > 2. Pair $j = 0$: $\omega_0 = 1$, wavelength $2\pi\approx6.3$. Pair $j = 255$: $\omega = 10000^{-510/512}$, wavelength $2\pi\cdot10000^{510/512}\approx 6.1\times10^4$ (just under $10000\cdot2\pi\approx6.3\times10^4$).
 > > 3. Each pair contributes $\sin(\omega a)\sin(\omega(a+k)) + \cos(\omega a)\cos(\omega(a+k)) = \cos(\omega k)$, so the dot product is $\sum_j\cos(\omega_j k)$.
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/fall-2025#problem-1--true-or-false-30-pts|Fall 2025 1(g)]]: positional encoding tells the model the order and relative positions of tokens (True). The sinusoidal formula was printed on the [[9-midterm-2/fall-2025#the-formula-sheet-that-came-with-the-exam|Fall 2025 formula sheet]]. Drill: [[9-midterm-2/review-attention-and-transformers#positional-encoding|positional encoding review]].
 
 ## PyTorch docs

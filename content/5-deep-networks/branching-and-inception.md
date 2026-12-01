@@ -1,7 +1,7 @@
 ---
 title: "Branching and Inception blocks"
 description: "Networks as graphs: forward() can split and merge paths; torch.cat needs the same H and W, addition needs the same C, H and W; the Inception block and its 1×1 bottlenecks (the GoogLeNet trick), DenseNet-style and multi-scale connections, two-head models, and how to fix shape mismatches."
-tags: [topic, deep-nets]
+tags: [topic, deep-nets, midterm-2]
 aliases: ["Inception block", "Inception", "GoogLeNet trick", "1x1 convolution", "1×1 convolution", "bottleneck", "DenseNet", "two-head network", "multi-head network", "merging branches"]
 ---
 
@@ -58,7 +58,7 @@ Autograd does not care about the shape of the graph: [[2-calculus-and-optimizati
 > A $k\times k$ convolution costs $C_\text{out}C_\text{in}k^2$ weights, linear in its input channels. Halving the channels with a 1×1 convolution first halves the big kernel's cost, and the 1×1 itself adds only $C_\text{in}C_\text{mid} + C_\text{mid}$. Lecture 16's branches on a 64-channel input with 32 outputs: the 3×3 branch drops from 18,464 to $2{,}080 + 9{,}248 = 11{,}328$ parameters (61%), the 5×5 branch from 51,232 to $2{,}080 + 25{,}632 = 27{,}712$ (54%). The bigger the kernel, the more the trick saves.
 
 > [!exam] Said in class
-> The output-shape formula "probably would be on the exam". Be able to compute a layer's output shape, its number of parameters and its receptive field.
+> He said the output-shape formula "probably would be on the exam". Be able to compute a layer's output shape, its number of parameters and its receptive field.
 
 ## Merge rules
 

@@ -1,7 +1,7 @@
 ---
 title: "Loss functions in PyTorch"
 description: "The loss classes in torch.nn used in the course — MSELoss, BCELoss, BCEWithLogitsLoss, CrossEntropyLoss (and NLLLoss) — what each expects as input and target (probabilities vs logits, float vs class indices, shapes), the reduction argument, and hand-checked numbers."
-tags: [topic, training]
+tags: [topic, training, midterm-2]
 aliases: ["loss function", "criterion", "nn.MSELoss", "nn.BCELoss", "nn.BCEWithLogitsLoss", "nn.CrossEntropyLoss", "reduction", "logits"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Layer norm, residuals and the feed-forward block"
 description: "The two blocks that turn the Skinny Transformer into the Medium one: the position-wise feed-forward network (the same two-layer MLP on every token) and the Add & Norm wrapper LayerNorm(x + Sublayer(x)); layer norm's formula worked by hand and compared with batch norm, why transformers use it, parameter counts, the course code (one shared LayerNorm) versus the paper, and a correction to the lecture's description."
-tags: [topic, transformers]
+tags: [topic, transformers, midterm-2]
 aliases: ["layer norm", "layer normalization", "LayerNorm", "Add & Norm", "add and norm", "position-wise feed-forward", "FFN", "feed-forward network"]
 ---
 
@@ -173,7 +173,7 @@ From the [[7-transformers/transformer-architecture#results|saved Lecture 20 resu
 > > 2. FFN 2,099,712; two layer norms 2,048; with the attention block (1,050,624) the layer has 3,152,384 parameters, two-thirds of them in the FFN.
 > > 3. Layer norm: 7 means (one per token, over 128 features). Batch norm: 128 means (one per feature, over the 7 rows).
 
-> [!exam] On the Midterm 2 practice exams
+> [!exam] On the past Midterm 2 exams
 > [[9-midterm-2/fall-2025#problem-1--true-or-false-30-pts|Fall 2025 1(f)]]: Add & Norm uses layer norm, not batch norm. [[9-midterm-2/spring-2026#problem-7--attention-is-all-you-need-15-pts|Spring 2026 Q7]]: write the feed-forward layer and place the two layer norms and skip connections of an encoder layer. Drill: [[9-midterm-2/review-attention-and-transformers#inside-a-layer|inside a layer]].
 
 ## PyTorch docs
