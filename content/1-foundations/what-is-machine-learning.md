@@ -2,7 +2,7 @@
 title: "What is machine learning?"
 description: "Learning a function from data so it generalizes to unseen inputs: supervised vs unsupervised learning, the four ingredients (dataset, model with parameters θ, loss, learning algorithm), how to classify a problem and name its xᵢ and yᵢ, AI vs ML, and the Lecture 1 ResNet-18 demo (random vs pretrained weights)."
 tags: [topic, foundations, midterm-1]
-aliases: ["machine learning", "supervised learning", "unsupervised learning", "self-supervised learning", "ingredients of a machine learning problem", "learnable parameters"]
+aliases: ["machine learning", "supervised learning", "unsupervised learning", "ingredients of a machine learning problem", "learnable parameters"]
 ---
 
 *Lecture 1 (with the "ingredients" recap from Lecture 10) · [[1-foundations/index|Foundations]] · next: [[1-foundations/tensors|tensors]]*
@@ -61,7 +61,7 @@ No labels. Examples from the lecture:
 
 - **Clustering**: group examples into a (possibly unknown) number of groups, for example "how many different people speak across these audio clips?", assuming clips of the same speaker sound alike.
 - **Generation**: create new images of faces; there is no single correct answer, but a model can learn what faces have in common from many examples.
-- **Self-supervised learning**: train on a **proxy task** whose labels come for free, such as predicting whether an image was rotated by 90°, or filling in deleted words in a sentence (how language models are trained).
+- **Self-supervised learning**: train on a **proxy task** whose labels come for free, such as predicting whether an image was rotated by 90°, or filling in deleted words in a sentence (how language models are trained). Lecture 25 returns to it: [[10-self-supervised-learning/self-supervised-learning|self-supervised learning]] and [[10-self-supervised-learning/pretext-tasks|pretext tasks]].
 
 The lecture goals also mention **discriminative** vs **generative** models: a discriminative model maps an input to an output (a label or a probability of each label given $x$); a generative model learns what the data itself looks like, well enough to produce new examples.
 
@@ -152,4 +152,4 @@ Norwich terrier 0.00019351467199157923
 - [`torch.nn.functional.softmax`](https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.softmax.html), [`torch.topk`](https://docs.pytorch.org/docs/stable/generated/torch.topk.html) — scores to probabilities, and the $k$ largest.
 - [`torch.no_grad`](https://docs.pytorch.org/docs/stable/generated/torch.no_grad.html) — inference without building a graph.
 
-Related: [[1-foundations/tensors]] · [[4-pytorch-training/experimental-setup]] · [[3-linear-models/logistic-regression]] · [[5-deep-networks/cnn-architectures]] · [[lectures|Lecture map]]
+Related: [[1-foundations/tensors]] · [[4-pytorch-training/experimental-setup]] · [[3-linear-models/logistic-regression]] · [[5-deep-networks/cnn-architectures]] · [[10-self-supervised-learning/index|Self-supervised learning]] · [[lectures|Lecture map]]

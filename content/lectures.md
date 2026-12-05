@@ -1,6 +1,6 @@
 ---
 title: "Lectures → topics"
-description: "Every ECE 364 lecture notebook so far (Lectures 1–23), its title, and the topic pages that cover it."
+description: "Every ECE 364 lecture notebook so far (Lectures 1–25), its title, and the topic pages that cover it."
 tags: [unit]
 aliases: ["lecture map"]
 ---
@@ -32,3 +32,5 @@ The site is organized by topic. This table goes the other way: from a lecture no
 | 21 | Transformers IV: Beyond Sequence Transduction | [[7-transformers/pytorch-transformer-layers\|PyTorch's Transformer layers]] · [[7-transformers/text-classification-with-transformers\|Text classification with a Transformer encoder]] · [[7-transformers/vision-transformer\|Vision Transformer]] |
 | 22 | Model Training Best Practices *(outside the Midterm 2 scope)* | [[4-pytorch-training/underfitting-and-overfitting\|Underfitting and overfitting]] · [[4-pytorch-training/learning-rate-schedulers\|Learning-rate schedulers]] · [[4-pytorch-training/tensorboard-and-logging\|TensorBoard and logging]] |
 | 23 | Midterm 2 Review | [[9-midterm-2/lecture-23-review\|Lecture 23: the review as given in class]] · [[9-midterm-2/index\|Midterm 2]] |
+| 24 | *(Midterm 2, no lecture)* | [[9-midterm-2/index\|Midterm 2]] |
+| 25 | Self-supervised Learning | [[10-self-supervised-learning/self-supervised-learning\|Self-supervised learning]] · [[10-self-supervised-learning/pretext-tasks\|Pretext tasks]] · [[10-self-supervised-learning/pretraining-and-linear-probes\|Pre-training and linear probes]] · [[10-self-supervised-learning/contrastive-learning\|Contrastive learning]] |

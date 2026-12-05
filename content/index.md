@@ -1,6 +1,6 @@
 ---
 title: "ECE 364 · Programming Methods for Machine Learning"
-description: "Review notes for ECE 364 (Fall 2026, Illinois), organized by topic: tensors, matrix calculus, gradient descent and backpropagation, linear and logistic regression, PyTorch training, MLPs, CNNs and RNNs, embeddings, attention, Transformers and Vision Transformers, and training practice — each page with the must-know summary, diagrams, code from the lecture notebooks and links to the PyTorch docs — plus Midterm 1 and Midterm 2 sections with every past exam worked."
+description: "Review notes for ECE 364 (Fall 2026, Illinois), organized by topic: tensors, matrix calculus, gradient descent and backpropagation, linear and logistic regression, PyTorch training, MLPs, CNNs and RNNs, embeddings, attention, Transformers and Vision Transformers, training practice, and self-supervised and contrastive learning — each page with the must-know summary, diagrams, code from the lecture notebooks and links to the PyTorch docs — plus Midterm 1 and Midterm 2 sections with every past exam worked."
 tags: [unit]
 ---
 
@@ -40,6 +40,9 @@ The machinery every model uses: [[4-pytorch-training/nn-module|nn.Module]] · [[
 
 ### [[8-diffusion-models/index|8 · Diffusion models]] — beyond the lectures
 How image generators reverse a noising process: [[8-diffusion-models/brownian-motion-and-forward-diffusion|Forward diffusion]] · [[8-diffusion-models/reverse-time-sde-and-score-matching|Reverse-time SDE and score matching]] · [[8-diffusion-models/ddpm|DDPM]] · [[8-diffusion-models/fast-sampling-ddim-and-ode-solvers|Fast sampling]] · [[8-diffusion-models/guidance-and-latent-diffusion|Guidance and latent diffusion]] · [[8-diffusion-models/flow-matching-and-rectified-flow|Flow matching]] · [[8-diffusion-models/modern-image-generators|Modern image generators]]
+
+### [[10-self-supervised-learning/index|10 · Self-supervised learning]] — Lecture 25
+Learning from unlabelled data with pretext tasks, then reusing the trained backbone: [[10-self-supervised-learning/self-supervised-learning|Self-supervised learning]] · [[10-self-supervised-learning/pretext-tasks|Pretext tasks]] · [[10-self-supervised-learning/pretraining-and-linear-probes|Pre-training and linear probes]] · [[10-self-supervised-learning/contrastive-learning|Contrastive learning]]
 
 ### [[6-midterm-1/index|6 · Midterm 1]] — past exams, worked
 Scope: Lectures 2–9 and HW 1–3.

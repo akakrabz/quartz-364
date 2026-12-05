@@ -60,6 +60,8 @@ content/9-midterm-2/                   same shape as 6-midterm-1: the four past 
                                        in place and marked), review by problem type, formula sheet, T/F bank, practice, skipped topics,
                                        errata; plus L23 (the in-class review and the learning objectives). The hub ends with the record
                                        of what was announced for the Fall 2026 exam (logistics, scope, format, formula sheet, hints)
+content/10-self-supervised-learning/  L25: self-supervised learning, pretext tasks (jigsaw, rotations, missing words), pre-training
+                                       and linear probes, foundation models, contrastive learning (triplet, InfoNCE, SimCLR, CLIP, DINO)
 content/images/                        lecture figures, named lNN-<name>.png after the notebook folder they came from
 tools/                                 spec, checkers, figure generators (see §5)
 ```
@@ -72,7 +74,7 @@ The two exam sections are kept parallel: the same hub sections in the same order
 
 `tools/SPEC.md` is the full spec every page was written to; the short version:
 
-- **Topic pages**: frontmatter `title`, `description`, `tags` (`topic`, a unit tag `foundations | calculus | linear-models | training | deep-nets | transformers`, and `midterm-1` for Lectures 2-9 or `midterm-2` for Lectures 10-11 and 14-21), `aliases`. Exam pages are tagged `exam` plus `midterm-1` or `midterm-2`. Then an italic meta line (lectures, unit, prerequisites), `> [!abstract] In one breath`, `## What it is`, `## What you should know` (the review checklist), topic sections with math, figures and notebook code, `> [!trap]` and `> [!exam]` callouts, `## PyTorch docs`, and `Related:` as the last line.
+- **Topic pages**: frontmatter `title`, `description`, `tags` (`topic`, a unit tag `foundations | calculus | linear-models | training | deep-nets | transformers | self-supervised`, and `midterm-1` for Lectures 2-9 or `midterm-2` for Lectures 10-11 and 14-21; Lecture 25 pages have no exam tag), `aliases`. Exam pages are tagged `exam` plus `midterm-1` or `midterm-2`. Then an italic meta line (lectures, unit, prerequisites), `> [!abstract] In one breath`, `## What it is`, `## What you should know` (the review checklist), topic sections with math, figures and notebook code, `> [!trap]` and `> [!exam]` callouts, `## PyTorch docs`, and `Related:` as the last line.
 - **Code** comes from the lecture notebooks (trimmed); printed output only where the notebook printed it or it can be derived by hand. Comments of 7 words or fewer.
 - **PyTorch links**: `https://docs.pytorch.org/docs/stable/generated/<full.name>.html` for APIs, `.../stable/<page>.html#<anchor>` for topic pages (e.g. `data.html#torch.utils.data.DataLoader`). Note `nn.Flatten` lives at `generated/torch.nn.modules.flatten.Flatten.html`.
 - **Math**: `$…$` inline, `$$…$$` on their own lines (prefixed with `> ` inside callouts). No macros; inside tables use `\lvert…\rvert` and `\mid`, never a bare `|`.
@@ -100,6 +102,15 @@ git clone --depth 1 --filter=blob:none --sparse -b release/0.29 https://github.c
 ```
 
 ## 6. What's here
+
+Build 8, 2026-12-05 — Lecture 25, self-supervised learning (Lecture 24 was Midterm 2).
+
+- **New unit** `content/10-self-supervised-learning/` (index + 4 topic pages), from `py-complete/Lecture25/L25_Self_Supervised_Learning.ipynb`: `self-supervised-learning` (the three paradigms, pretext task and supervisory signal, why, the two-stage recipe), `pretext-tasks` (jigsaw puzzles, rotations, missing and next words, the lecture exercise with this site's suggested answers, what makes a good pretext task), `pretraining-and-linear-probes` (backbone, task-specific head, linear probe as logistic regression on frozen features, freezing vs fine-tuning, foundation models), `contrastive-learning` (anchor/positive/negative, triplet loss, InfoNCE / NT-Xent, SimCLR, CLIP, DINO). Unit tag `self-supervised`; no exam tag (no exam scope has been announced for this material). The folder sorts after `8-diffusion-models` and before the exam folders; the home page lists it there too.
+- **Sources.** The notebook is text only (no code cells, no outputs) and shows three figures, copied as `content/images/l25-jigsaw.jpg`, `l25-rotations.png`, `l25-contrastive.jpg` (two from the cited papers, one from V7 Labs' guide). No Lecture 25 recording was in `transcript/` (newest file: Nov 13), so the pages have no **From the lecture** sections; add them when a transcript appears. Details beyond the notebook are in callouts or sentences marked "from the paper": jigsaw geometry and the 1,000-permutation set (Noroozi and Favaro), the rotation ablation and best block (Gidaris et al.), and the SimCLR, CLIP and DINO facts, each read from the arXiv PDFs the notebook links. The triplet and InfoNCE losses are not in the notebook and are marked so. The notebook dates the jigsaw paper 2017; the page gives arXiv March 2016.
+- **Code.** The three PyTorch snippets (rotation batch, linear probe, NT-Xent) are this site's, built from APIs of earlier lectures, and say so; PyTorch is not installed where they were written, so their index arithmetic is mirrored in numpy in `tools/verify_ssl.py`. The linear-probe page warns that torchvision's ResNet-18 weights are supervised.
+- **Figures:** 4 new (`tools/figs_ssl.py`: the three paradigms, pre-train then probe, the triplet in feature space, the temperature plot computed from the worked InfoNCE example).
+- **Also changed:** `lectures.md` (rows 24 and 25), home page (unit 10 section, description), `quartz.ts` (four slugs), `what-is-machine-learning` (its alias "self-supervised learning" moved to the new unit; links to it), `data-augmentation` (Related), `tools/SPEC.md`, this file.
+- **Checked:** `tools/check.py` passes on 114 pages (2,589 links, 8,371 KaTeX expressions); `python3 -B tools/verify_ssl.py` recomputes every number on the new pages (41 checks, ends with ALL OK). `check_doclinks.py` was not run (no docs clones here); the new PyTorch links are `torch.rot90`, `torch.repeat_interleave`, `torch.randperm`, `torch.nn.Identity`, `nn.Module.requires_grad_`/`eval`, `torch.no_grad`, `nn.TripletMarginLoss`, `F.cosine_similarity`, `F.normalize`, `F.cross_entropy`, `Tensor.fill_diagonal_`, `transforms.v2.RandomResizedCrop`/`ColorJitter` and the transfer-learning tutorial. No independent review; the Quartz build was not run. The final-project folder (`homework/Final/`) appeared at the same time and has no page.
 
 Build 7, 2026-11-22 — the Midterm 2 section settled after the exam (Tue Nov 17, 2026). Organisation and wording only: no mathematics, solution or number changed, and no file or folder was renamed.
 

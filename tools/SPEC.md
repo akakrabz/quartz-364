@@ -25,6 +25,7 @@ content/
   7-transformers/               L18 onward (embeddings, tokenization, then attention/transformers)
   9-midterm-2/                  past Midterm 2s, worked; review by problem type; formula sheet; T/F bank (same shape as 6-midterm-1)
   8-diffusion-models/           beyond the lectures: diffusion / score-based image generation and newer methods
+  10-self-supervised-learning/  L25 (after Midterm 2, which was Lecture 24)
 ```
 
 Each unit folder has an `index.md` (title, one-paragraph overview, ordered list of its topic pages with a one-line hook each,
@@ -113,6 +114,12 @@ which lectures it covers).
 - flow-matching-and-rectified-flow — flow matching, rectified flow, the link to diffusion, why recent models use it
 - modern-image-generators — newer implementations: diffusion transformers (DiT, MMDiT), Stable Diffusion 3, FLUX and other recent systems, few-step generation (as of the research date, with sources)
 
+10-self-supervised-learning/  (L25; the notebook is text only, no transcript yet; facts beyond it come from the linked papers and are marked)
+- self-supervised-learning — supervised vs unsupervised vs self-supervised, pretext task, supervisory signal, why, the two-stage recipe (L25)
+- pretext-tasks — jigsaw puzzles, image rotations, missing and next words, the lecture exercise, what makes a good pretext task (L25)
+- pretraining-and-linear-probes — backbone, task-specific head, linear probe, freezing vs fine-tuning, foundation models (L25)
+- contrastive-learning — anchor/positive/negative, triplet loss, InfoNCE / NT-Xent, SimCLR, CLIP, DINO (L25)
+
 6-midterm-1/  (see the exam agent's brief)
 - index, fall-2024, spring-2025, fall-2025, spring-2026, formula-sheet, true-false, practice-problems (+ others as needed)
 
@@ -137,7 +144,7 @@ which lectures it covers).
 ---
 title: "Gradient descent"
 description: "One specific sentence: what the page covers (shown in previews and search)."
-tags: [topic, calculus, midterm-1]          # topic + unit tag (foundations | calculus | linear-models | training | deep-nets | transformers | diffusion); midterm-1 if in Lectures 2-9 / HW 1-3; midterm-2 if in Lectures 10-11, 14-21 / HW 4-6
+tags: [topic, calculus, midterm-1]          # topic + unit tag (foundations | calculus | linear-models | training | deep-nets | transformers | diffusion | self-supervised); midterm-1 if in Lectures 2-9 / HW 1-3; midterm-2 if in Lectures 10-11, 14-21 / HW 4-6
 aliases: ["gradient descent", "GD", "learning rate"]
 ---
 
