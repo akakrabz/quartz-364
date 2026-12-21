@@ -1,7 +1,7 @@
 ---
 title: "Autograd"
 description: "PyTorch's automatic differentiation engine in practice: requires_grad and leaf tensors, backward() and where gradients land, why .grad accumulates and must be cleared, retain_grad, torch.no_grad for updates, detach/item/numpy, and the classic bugs in a hand-written gradient-descent loop."
-tags: [topic, calculus, midterm-1]
+tags: [topic, calculus]
 aliases: ["torch.autograd", "requires_grad", "backward", "loss.backward()", "no_grad", "torch.no_grad", "detach", "retain_grad", "gradient accumulation", "leaf tensor"]
 ---
 
@@ -122,7 +122,7 @@ From [[4-pytorch-training/optimizers|Lecture 10]] on, an optimizer replaces the 
 > - Calling `backward()` on a vector loss (e.g. `reduction='none'`) without reducing it to a scalar.
 
 > [!exam] On the exams
-> Autograd appears as a 5–6 point "find the bug in this gradient-descent loop" question (Spring 2025 Q2, Spring 2026 Q3) and as T/F items ("`requires_grad` must be True…", "`loss.backward()` … immediately updates the weights"). See [[6-midterm-1/spring-2025|Spring 2025]], [[6-midterm-1/spring-2026|Spring 2026]], [[6-midterm-1/true-false|T/F bank]].
+> Autograd appears as a 5–6 point "find the bug in this gradient-descent loop" question (Spring 2025 Q2, Spring 2026 Q3) and as T/F items ("`requires_grad` must be True…", "`loss.backward()` … immediately updates the weights"). See [[6-review-foundations/spring-2025|Spring 2025]], [[6-review-foundations/spring-2026|Spring 2026]], [[6-review-foundations/true-false|T/F bank]].
 
 ## PyTorch docs
 

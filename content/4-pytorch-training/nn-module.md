@@ -1,7 +1,7 @@
 ---
 title: "nn.Module: models as classes"
 description: "How to write a PyTorch model: subclass torch.nn.Module, call super().__init__(), register learnable parameters with nn.Parameter or nn.Linear, implement forward, and let model.parameters() collect everything for the optimizer — with the lecture's polynomial, logistic-regression and multi-class models."
-tags: [topic, training, midterm-2]
+tags: [topic, training]
 aliases: ["torch.nn.Module", "nn.Parameter", "nn.Linear", "nn.Sequential", "nn.ModuleList", "forward method", "model.parameters()"]
 ---
 
@@ -182,7 +182,7 @@ The `nn.Sequential` above has $784\cdot128+128 + 128\cdot64+64 + 64\cdot10+10 = 
 > - **Shapes.** `nn.Linear(d, K)` wants the feature dimension **last**: $(B, d)$, not $(d, B)$. Its weight is $(K, d)$, the transpose of what you might write on paper as $W\in\mathbb{R}^{d\times K}$.
 
 > [!exam] On the exams
-> Lectures 10–11 come after the Midterm 1 scope (Lectures 2–9), but both Spring exams had a 10–15 point code question on them — see [[6-midterm-1/spring-2026|Spring 2026]] Q8 and [[6-midterm-1/spring-2025|Spring 2025]] Q7. Spring 2026 Q8(ii) asked for a linear model on $B\times 3$ inputs returning $B$ predictions:
+> Lectures 10–11 come after the first exam's material (Lectures 2–9), but both Spring exams had a 10–15 point code question on them — see [[6-review-foundations/spring-2026|Spring 2026]] Q8 and [[6-review-foundations/spring-2025|Spring 2025]] Q7. Spring 2026 Q8(ii) asked for a linear model on $B\times 3$ inputs returning $B$ predictions:
 >
 > ```python
 > class HomePriceModel(nn.Module):
@@ -196,8 +196,8 @@ The `nn.Sequential` above has $784\cdot128+128 + 128\cdot64+64 + 64\cdot10+10 = 
 >
 > The `nn.Linear` alternative is `self.model = nn.Linear(num_features, 1)` with `return self.model(x).squeeze(-1)` — the `squeeze` turns $(B, 1)$ into the required $(B,)$.
 
-> [!exam] On the past Midterm 2 exams
-> Every past Midterm 2 has a write-the-module problem: [[9-midterm-2/fall-2024#problem-3--a-custom-block-20-pts|Fall 2024 Q3]] (a gated block from three equations), [[9-midterm-2/fall-2025#problem-3--a-new-recurrent-layer-15-pts|Fall 2025 Q3]] (a recurrent layer: sizes, count and a bug), [[9-midterm-2/spring-2025#problem-7--attention-is-all-you-need-15-pts|Spring 2025 Q7]] (an attention module) and [[9-midterm-2/spring-2026#problem-7--attention-is-all-you-need-15-pts|Spring 2026 Q7]] (a feed-forward layer and an encoder layer). Drill: [[9-midterm-2/review-pytorch-modules|writing modules and data pipelines]].
+> [!exam] On the past exams
+> Every past second exam has a write-the-module problem: [[9-review-deep-learning/fall-2024#problem-3--a-custom-block-20-pts|Fall 2024 Q3]] (a gated block from three equations), [[9-review-deep-learning/fall-2025#problem-3--a-new-recurrent-layer-15-pts|Fall 2025 Q3]] (a recurrent layer: sizes, count and a bug), [[9-review-deep-learning/spring-2025#problem-7--attention-is-all-you-need-15-pts|Spring 2025 Q7]] (an attention module) and [[9-review-deep-learning/spring-2026#problem-7--attention-is-all-you-need-15-pts|Spring 2026 Q7]] (a feed-forward layer and an encoder layer). Drill: [[9-review-deep-learning/review-pytorch-modules|writing modules and data pipelines]].
 
 ## PyTorch docs
 

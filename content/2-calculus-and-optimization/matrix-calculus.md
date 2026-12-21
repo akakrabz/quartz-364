@@ -1,7 +1,7 @@
 ---
 title: "Matrix calculus"
 description: "Derivatives of scalar and vector functions of vectors: the shape rule, the identities for aᵀx, xᵀAx and ½‖y − Ax‖², Jacobians in numerator and denominator layout, product and chain rules with matrices, and checking answers with torch.autograd.functional.jacobian."
-tags: [topic, calculus, midterm-1]
+tags: [topic, calculus]
 aliases: ["Jacobian", "Jacobians", "Jacobian matrix", "numerator layout", "denominator layout", "vector calculus", "matrix derivatives"]
 ---
 
@@ -135,7 +135,7 @@ With a $4\times4$ $A$ for Example 3 and a $6\times4$ $A$ and $y\in\mathbb{R}^6$ 
 > - Dropping the $-I$ from $b=y-a$: the answer is $A^\top(Ax-y)$, not $A^\top(y-Ax)$.
 
 > [!exam] On the exams
-> Matrix calculus is worth 5–6 points directly (a one-liner such as "find $\nabla_x a^\top x$ and explain") and feeds the gradient-descent and linear-regression problems: Fall 2025 Q3 needs $\nabla(x^\top x-3)^2=4(x^\top x-3)x$, and every linear-regression derivation needs $A^\top(Ax-y)$. See [[6-midterm-1/fall-2025|Fall 2025]], [[6-midterm-1/spring-2025|Spring 2025]], [[6-midterm-1/spring-2026|Spring 2026]] and the [[6-midterm-1/formula-sheet|formula sheet]].
+> Matrix calculus is worth 5–6 points directly (a one-liner such as "find $\nabla_x a^\top x$ and explain") and feeds the gradient-descent and linear-regression problems: Fall 2025 Q3 needs $\nabla(x^\top x-3)^2=4(x^\top x-3)x$, and every linear-regression derivation needs $A^\top(Ax-y)$. See [[6-review-foundations/fall-2025|Fall 2025]], [[6-review-foundations/spring-2025|Spring 2025]], [[6-review-foundations/spring-2026|Spring 2026]] and the [[6-review-foundations/formula-sheet|formula sheet]].
 
 > [!question]- Practice (Lecture 12 review): $\mathrm{Tr}(xx^\top)$ and $\tfrac12\Vert Ax\Vert_2^2$
 > (a) $f(x)=\mathrm{Tr}(xx^\top)$. The diagonal of $xx^\top$ is $x_1^2,\ldots,x_n^2$, so $f=\sum_ix_i^2=x^\top x$ and $\partial f/\partial x=2x$.

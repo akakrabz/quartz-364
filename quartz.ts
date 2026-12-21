@@ -2,10 +2,10 @@ import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/conf
 import * as ExternalPlugin from "./.quartz/plugins"
 
 // Order the Explorer ("Course map"): topic folders by name (numeric prefixes fix the
-// unit order), exam folders last, and pages inside a unit in course order (list below).
-// The two exam folders list the same kinds of page in the same order (exams, reviews,
-// formula sheet, T/F bank, practice, Spring-only / skipped topics, errata); Midterm 2's
-// Lecture 23 page comes after them.
+// unit order), the two review folders last, and pages inside a unit in course order
+// (list below). The two review folders list the same kinds of page in the same order
+// (past exams, reviews by problem type, formula sheet, T/F bank, practice, topics
+// outside the course, errata); Review II's Lecture 23 page comes after them.
 //
 // NOTE: this function is serialized with .toString() and re-run in the browser,
 // so it must stay self-contained (no imports, no outer variables).
@@ -14,9 +14,9 @@ ExternalPlugin.Explorer({
     if (a.isFolder !== b.isFolder) {
       return a.isFolder ? -1 : 1
     }
-    // exam folders (6-midterm-1, …) after all topic units
-    const ea = (a.slugSegment ?? "").includes("midterm") ? 1 : 0
-    const eb = (b.slugSegment ?? "").includes("midterm") ? 1 : 0
+    // review folders (6-review-foundations, 9-review-deep-learning) after all topic units
+    const ea = /^\d+-review-/.test(a.slugSegment ?? "") ? 1 : 0
+    const eb = /^\d+-review-/.test(b.slugSegment ?? "") ? 1 : 0
     if (ea !== eb) {
       return ea - eb
     }

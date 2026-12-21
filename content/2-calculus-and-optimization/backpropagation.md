@@ -1,7 +1,7 @@
 ---
 title: "Backpropagation"
 description: "Reverse-mode automatic differentiation on a computational graph: the adjoint z̄ᵢ = ∂f/∂zᵢ, the rule that sums one term per successor, a complete worked example with numbers, exam-style graphs, vanishing gradients through stacked sigmoids, and how backpropagation compares with numeric and symbolic differentiation."
-tags: [topic, calculus, midterm-1]
+tags: [topic, calculus]
 aliases: ["backprop", "backward pass", "adjoint", "adjoints", "reverse-mode automatic differentiation", "reverse accumulation", "automatic differentiation", "vanishing gradient", "vanishing gradients"]
 ---
 
@@ -108,7 +108,7 @@ $$
 \bar a_1=\bar a_2(2a_1)+\bar a_3e^{a_1}+\bar a_4a_3=2a_1a_3+e^{a_1}(a_1+a_2+1)+a_3 .
 $$
 
-Check: $\bar a_1=2xe^x+e^x(x+x^2+1)+e^x=e^x(x^2+3x+2)=\frac{d}{dx}(x^2e^x+xe^x+e^x)$. ✓ Both $a_1$ (three successors) and $a_3$ (three successors) fan out. Full problem: [[6-midterm-1/fall-2025|Fall 2025]].
+Check: $\bar a_1=2xe^x+e^x(x+x^2+1)+e^x=e^x(x^2+3x+2)=\frac{d}{dx}(x^2e^x+xe^x+e^x)$. ✓ Both $a_1$ (three successors) and $a_3$ (three successors) fan out. Full problem: [[6-review-foundations/fall-2025|Fall 2025]].
 
 ## Practice: the Lecture 12 review graph
 
@@ -127,7 +127,7 @@ $f(x,y)=2\cos^2(xy)+\ln(\cos(xy))$ with the unlabeled graph from [[2-calculus-an
 > $$
 > which expand to (a) since $\sin/\cos=\tan$. (Numerically at $(0.5,1)$: $\bar z_1\approx-2.2292$, matching a finite-difference check.)
 
-More: [[6-midterm-1/practice-problems|practice problems]] (a graph with fan-out into a log), [[6-midterm-1/fall-2024|Fall 2024 Q4]] ($\sin x+e^{\sin x}+\sin^2x+364$), [[6-midterm-1/spring-2025|Spring 2025]] (a subtraction edge, local partial $-1$), [[6-midterm-1/spring-2026|Spring 2026]] (log-softmax).
+More: [[6-review-foundations/practice-problems|practice problems]] (a graph with fan-out into a log), [[6-review-foundations/fall-2024|Fall 2024 Q4]] ($\sin x+e^{\sin x}+\sin^2x+364$), [[6-review-foundations/spring-2025|Spring 2025]] (a subtraction edge, local partial $-1$), [[6-review-foundations/spring-2026|Spring 2026]] (log-softmax).
 
 ## Vanishing gradients through stacked sigmoids
 
@@ -162,7 +162,7 @@ There is also **forward-mode** accumulation (e.g. with dual numbers), which push
 > - Answering in node variables when the question says "in terms of $x$" (or the reverse).
 
 > [!exam] On the exams
-> 18–25 points on every Midterm 1, always the same four parts. True/false items: "backpropagation involves a forward pass followed by a backward pass" (True, Fall 2025), "backpropagation computes exact gradients" (True), "its main cost is memory for intermediate values" (True). See [[6-midterm-1/true-false|the T/F bank]] and the [[6-midterm-1/formula-sheet|formula sheet]].
+> 18–25 points on every past first exam, always the same four parts. True/false items: "backpropagation involves a forward pass followed by a backward pass" (True, Fall 2025), "backpropagation computes exact gradients" (True), "its main cost is memory for intermediate values" (True). See [[6-review-foundations/true-false|the T/F bank]] and the [[6-review-foundations/formula-sheet|formula sheet]].
 
 ## PyTorch docs
 

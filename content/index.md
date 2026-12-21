@@ -1,15 +1,17 @@
 ---
 title: "ECE 364 · Programming Methods for Machine Learning"
-description: "Review notes for ECE 364 (Fall 2026, Illinois), organized by topic: tensors, matrix calculus, gradient descent and backpropagation, linear and logistic regression, PyTorch training, MLPs, CNNs and RNNs, embeddings, attention, Transformers and Vision Transformers, training practice, and self-supervised and contrastive learning — each page with the must-know summary, diagrams, code from the lecture notebooks and links to the PyTorch docs — plus Midterm 1 and Midterm 2 sections with every past exam worked."
+description: "Archived course notes for ECE 364 (Fall 2026, Illinois), organized by topic: tensors, matrix calculus, gradient descent and backpropagation, linear and logistic regression, PyTorch training, MLPs, CNNs and RNNs, embeddings, attention, Transformers and Vision Transformers, training practice, and self-supervised and contrastive learning — each page with the must-know summary, diagrams, code from the lecture notebooks and links to the PyTorch docs — plus two review sections with past exams worked."
 tags: [unit]
 ---
 
-Notes for **ECE 364 — Programming Methods for Machine Learning** (University of Illinois, Fall 2026), built from the lecture notebooks. They are organized **by topic, not by lecture**: each page explains one idea, lists what you should know about it, and shows the math, a diagram and the PyTorch code. Every API mentioned links to the [PyTorch documentation](https://docs.pytorch.org/docs/stable/index.html).
+*Archived course-notes site for **ECE 364 — Programming Methods for Machine Learning** (University of Illinois, Fall 2026). The notes are complete and no longer updated.*
+
+The notes are built from the lecture notebooks and organized **by topic, not by lecture**: each page explains one idea, lists what you should know about it, and shows the math, a diagram and the PyTorch code. Every API mentioned links to the [PyTorch documentation](https://docs.pytorch.org/docs/stable/index.html).
 
 > [!tip] How to use this site
 > - Start a topic from its **unit page** below, or go from a lecture to its topics with [[lectures|Lectures → topics]].
-> - Every topic page opens with **In one breath** (the whole idea) and **What you should know** (the checklist to review), and ends with the **PyTorch docs** it uses. Pages for Lectures 14–22 also have **From the lecture**: the lecturer's main points, calculation shortcuts, analogies and exam hints, from the class recordings.
-> - The **[[6-midterm-1/index|Midterm 1]]** and **[[9-midterm-2/index|Midterm 2]]** sections are built the same way: the four past exams worked problem by problem, review pages by problem type, a formula sheet, a true/false bank and practice problems. Midterm 2 also has the [[9-midterm-2/lecture-23-review|Lecture 23 review]] with the learning objectives, and marks the parts of its past exams that were outside the Fall 2026 scope.
+> - Every topic page opens with **In one breath** (the whole idea) and **What you should know** (the checklist), and ends with the **PyTorch docs** it uses. Pages for Lectures 14–22 also have **From the lecture**: the lecturer's main points, calculation shortcuts and analogies, from the class recordings.
+> - The two **review** sections ([[6-review-foundations/index|Review I]] and [[9-review-deep-learning/index|Review II]]) work the course's past exams problem by problem, with review pages by problem type, a formula sheet, a true/false bank and practice problems.
 > - Hover a link for a preview; the graph view (top right) shows how topics connect.
 
 ## Course map
@@ -44,15 +46,13 @@ How image generators reverse a noising process: [[8-diffusion-models/brownian-mo
 ### [[10-self-supervised-learning/index|10 · Self-supervised learning]] — Lecture 25
 Learning from unlabelled data with pretext tasks, then reusing the trained backbone: [[10-self-supervised-learning/self-supervised-learning|Self-supervised learning]] · [[10-self-supervised-learning/pretext-tasks|Pretext tasks]] · [[10-self-supervised-learning/pretraining-and-linear-probes|Pre-training and linear probes]] · [[10-self-supervised-learning/contrastive-learning|Contrastive learning]]
 
-### [[6-midterm-1/index|6 · Midterm 1]] — past exams, worked
-Scope: Lectures 2–9 and HW 1–3.
-- **Past exams, worked:** [[6-midterm-1/fall-2024|Fall 2024]] · [[6-midterm-1/spring-2025|Spring 2025]] · [[6-midterm-1/fall-2025|Fall 2025]] · [[6-midterm-1/spring-2026|Spring 2026]]
-- **By problem type:** [[6-midterm-1/review-tensors|Tensors and views]] · [[6-midterm-1/review-gradient-descent|Matrix calculus and GD by hand]] · [[6-midterm-1/review-computational-graphs|Computational graphs]] · [[6-midterm-1/review-autograd|Autograd and find-the-bug]] · [[6-midterm-1/review-linear-regression|Linear regression]] · [[6-midterm-1/review-logistic-regression|Logistic regression]]
-- **Drill:** [[6-midterm-1/formula-sheet|Formula sheet]] · [[6-midterm-1/true-false|True/false bank]] · [[6-midterm-1/practice-problems|Practice problems]] · [[6-midterm-1/spring-only-topics|Spring-only topics]] · [[6-midterm-1/errata|Typos in the sources]]
+### [[6-review-foundations/index|Review I · Tensors to logistic regression]] — units 1–3
+- **Past exams, worked:** [[6-review-foundations/fall-2024|Fall 2024]] · [[6-review-foundations/spring-2025|Spring 2025]] · [[6-review-foundations/fall-2025|Fall 2025]] · [[6-review-foundations/spring-2026|Spring 2026]]
+- **By problem type:** [[6-review-foundations/review-tensors|Tensors and views]] · [[6-review-foundations/review-gradient-descent|Matrix calculus and GD by hand]] · [[6-review-foundations/review-computational-graphs|Computational graphs]] · [[6-review-foundations/review-autograd|Autograd and find-the-bug]] · [[6-review-foundations/review-linear-regression|Linear regression]] · [[6-review-foundations/review-logistic-regression|Logistic regression]]
+- **Drill:** [[6-review-foundations/formula-sheet|Formula sheet]] · [[6-review-foundations/true-false|True/false bank]] · [[6-review-foundations/practice-problems|Practice problems]] · [[6-review-foundations/spring-only-topics|Spring-only topics]] · [[6-review-foundations/errata|Typos in the sources]]
 
-### [[9-midterm-2/index|9 · Midterm 2]] — past exams, worked
-Scope: Lectures 10–11, 14–21 and HW 4–6 (MLPs, CNNs, RNNs, Transformers).
-- **Past exams, worked:** [[9-midterm-2/fall-2024|Fall 2024]] · [[9-midterm-2/spring-2025|Spring 2025]] · [[9-midterm-2/fall-2025|Fall 2025]] · [[9-midterm-2/spring-2026|Spring 2026]]
-- **By problem type:** [[9-midterm-2/review-sizes-and-parameters|Sizes and parameter counts]] · [[9-midterm-2/review-pytorch-modules|Writing modules and data pipelines]] · [[9-midterm-2/review-recurrent-networks|Recurrent networks]] · [[9-midterm-2/review-attention-and-transformers|Attention and Transformers]] · [[9-midterm-2/review-training-and-activations|Training behaviour and activations]] · [[9-midterm-2/review-choosing-models|Choosing a model]]
-- **Drill:** [[9-midterm-2/formula-sheet|Formula sheet]] · [[9-midterm-2/true-false|True/false bank]] · [[9-midterm-2/practice-problems|Practice problems]] · [[9-midterm-2/skipped-topics|Skipped topics]] · [[9-midterm-2/errata|Typos in the sources]]
-- **Review lecture:** [[9-midterm-2/lecture-23-review|Lecture 23, with the learning objectives]]
+### [[9-review-deep-learning/index|Review II · MLPs, CNNs, RNNs and Transformers]] — units 4, 5, 7
+- **Past exams, worked:** [[9-review-deep-learning/fall-2024|Fall 2024]] · [[9-review-deep-learning/spring-2025|Spring 2025]] · [[9-review-deep-learning/fall-2025|Fall 2025]] · [[9-review-deep-learning/spring-2026|Spring 2026]]
+- **By problem type:** [[9-review-deep-learning/review-sizes-and-parameters|Sizes and parameter counts]] · [[9-review-deep-learning/review-pytorch-modules|Writing modules and data pipelines]] · [[9-review-deep-learning/review-recurrent-networks|Recurrent networks]] · [[9-review-deep-learning/review-attention-and-transformers|Attention and Transformers]] · [[9-review-deep-learning/review-training-and-activations|Training behaviour and activations]] · [[9-review-deep-learning/review-choosing-models|Choosing a model]]
+- **Drill:** [[9-review-deep-learning/formula-sheet|Formula sheet]] · [[9-review-deep-learning/true-false|True/false bank]] · [[9-review-deep-learning/practice-problems|Practice problems]] · [[9-review-deep-learning/skipped-topics|Topics outside the course]] · [[9-review-deep-learning/errata|Typos in the sources]]
+- **Review lecture:** [[9-review-deep-learning/lecture-23-review|Lecture 23, with the learning objectives]]

@@ -1,7 +1,7 @@
 ---
 title: "Loss functions in PyTorch"
 description: "The loss classes in torch.nn used in the course — MSELoss, BCELoss, BCEWithLogitsLoss, CrossEntropyLoss (and NLLLoss) — what each expects as input and target (probabilities vs logits, float vs class indices, shapes), the reduction argument, and hand-checked numbers."
-tags: [topic, training, midterm-2]
+tags: [topic, training]
 aliases: ["loss function", "criterion", "nn.MSELoss", "nn.BCELoss", "nn.BCEWithLogitsLoss", "nn.CrossEntropyLoss", "reduction", "logits"]
 ---
 
@@ -104,10 +104,10 @@ The softmax and the sigmoid are monotone, so the class with the largest logit is
 > - **One-hot labels where indices are expected**, or the reverse.
 > - **Shape mismatch for MSE/BCE.** A $(B,1)$ prediction against a $(B,)$ target broadcasts to $(B,B)$ in MSE (PyTorch warns) — the loss is then silently wrong. Squeeze the prediction.
 > - **Arguments swapped**: `criterion(target, prediction)` gives a different (wrong) value for every loss except the symmetric MSE and L1.
-> - **Pairing MSE with a sigmoid output for classification** gives tiny gradients when the sigmoid saturates — a Spring 2026 true/false item ([[6-midterm-1/spring-2026|Spring 2026]] T/F).
+> - **Pairing MSE with a sigmoid output for classification** gives tiny gradients when the sigmoid saturates — a Spring 2026 true/false item ([[6-review-foundations/spring-2026|Spring 2026]] T/F).
 
 > [!exam] On the exams
-> The losses appear in the math form on Midterm 1 (BCE as the negative log-likelihood of [[3-linear-models/logistic-regression|logistic regression]]; cross-entropy with softmax in [[3-linear-models/multiclass-logistic-regression|multi-class]]). In code, Spring 2025 Q7 and Spring 2026 Q8 build `nn.MSELoss()` and call it as `criterion(output, target)`.
+> The losses appear in the math form on the first exams (BCE as the negative log-likelihood of [[3-linear-models/logistic-regression|logistic regression]]; cross-entropy with softmax in [[3-linear-models/multiclass-logistic-regression|multi-class]]). In code, Spring 2025 Q7 and Spring 2026 Q8 build `nn.MSELoss()` and call it as `criterion(output, target)`.
 
 ## PyTorch docs
 
